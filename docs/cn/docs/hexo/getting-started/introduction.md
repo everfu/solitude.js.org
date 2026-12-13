@@ -9,16 +9,17 @@ Solitude 4 是 Hexo 博客主题，提供文章、首页模块、特色页面、
 
 ## 从这里开始
 
-- [安装](/cn/docs/hexo/getting-started/installation) · 在 Hexo 站点中安装主题并完成首次预览。
-- [升级到 4.0](/cn/docs/hexo/getting-started/upgrade-v4) · 从 3.x 迁移到 4.0，核对配置和插件。
-- [使用](../configuration/site) · 配置站点和导航，撰写[第一篇文章](../content-writing/front-matter)。
-- [部署](../deployment/build) · 生成静态文件，发布到托管平台。
+1. [安装主题](./installation)并[启动预览](./first-run)，检查首页与样式。
+2. [设置站点和导航](../configuration/site)，再撰写[第一篇文章](../content-writing/front-matter)。需要折叠内容或选项卡时，查看[主题标签](../content-writing/tags-plugin)。
+3. [生成静态文件](../deployment/build)，再选择[托管平台](../deployment/hosting)。
+
+已有 3.x 博客可以按[升级到 4.0](./upgrade-v4)核对配置和插件。
 
 ## 主题实景
 
-![Hexo Solitude 示例首页的桌面实景](/showcase/hexo-home.webp)
+<ThemePreview edition="Hexo" />
 
-示例首页在置顶区收录实用教程，右侧栏放置作者资料与站点信息。 [浏览 Hexo 示例博客](https://solitude-demo.efu.me/)
+[浏览 Hexo 示例博客](https://solitude-demo.efu.me/) · [查看热门文章卡片教程](https://solitude-demo.efu.me/p/f86654a0.html)
 
 ## 环境
 

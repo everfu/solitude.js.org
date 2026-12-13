@@ -1,23 +1,35 @@
 import { defineConfig } from 'vitepress'
 import { groupIconMdPlugin, groupIconVitePlugin, localIconLoader } from 'vitepress-plugin-group-icons'
 import { versions, intro } from './versions.mjs'
-import { sidebar } from './catalog.mjs'
+import { articles, sidebar } from './catalog.mjs'
 import { aliases, emitStaticFiles } from './static.mjs'
 
 const origin = new URL(process.env.SITE_URL || 'https://solitude.js.org').origin
 function navigation(cn) {
-  const base = cn ? '/cn/docs/' : '/docs/'
   const guide = cn ? '/cn/guide/' : '/en/guide/'
   return [
     { text: cn ? '指南' : 'Guide', link: guide + 'what-is-solitude', activeMatch: '^' + guide + '(what-is-solitude|getting-started)' },
     { text: cn ? '参考' : 'Reference', link: guide + 'reference', activeMatch: '/reference(/|$)' },
-    { text: cn ? '主题版本' : 'Editions', items: versions.map(({ id, name }) => ({ text: name, link: base + id + intro })) }
+    { text: cn ? '主题实景' : 'Showcase', link: cn ? '/cn/resources' : '/en/resources' },
+    { text: cn ? '主题版本' : 'Editions', items: [
+      { text: 'Astro', link: page => page.frontmatter.editions?.astro ?? '/docs/astro' },
+      { text: 'Hugo', link: page => page.frontmatter.editions?.hugo ?? '/docs/hugo' },
+      { text: 'Hexo', link: page => page.frontmatter.editions?.hexo ?? '/docs/hexo' }
+    ] }
   ]
 }
 const edit = 'https://github.com/everfu/solitude.js.org/edit/main/docs/:path'
 export default defineConfig({
   title: 'Solitude', description: 'Solitude 博客主题的 Astro、Hugo 与 Hexo 使用指南。',
   cleanUrls: true,
+  transformPageData(page) {
+    const base = page.relativePath.startsWith('cn/') ? '/cn/docs/' : '/docs/'
+    const topic = page.relativePath.match(/^(?:cn\/)?docs\/[^/]+(\/.+)\.md$/)?.[1] ?? intro
+    page.frontmatter.editions = Object.fromEntries(versions.map(({ id }) => {
+      const target = base + id + topic
+      return [id, articles.has(target) ? target : base + id + intro]
+    }))
+  },
   markdown: { config: md => md.use(groupIconMdPlugin) },
   sitemap: { hostname: origin },
   head: [
@@ -57,7 +69,7 @@ export default defineConfig({
         const html = md.render(source, env)
         if (env.frontmatter?.search === false) return ''
         const edition = versions.find(({ id }) => env.relativePath.includes('docs/' + id + '/'))
-        return edition ? html.replace(/(<h1\b[^>]*>)/, '$1' + edition.name + ' · ') : html
+        return edition && !env.relativePath.endsWith('/introduction.md') ? html.replace(/(<h1\b[^>]*>)/, '$1' + edition.name + ' · ') : html
       },
       miniSearch: { options: { tokenize: (text) => Array.from(new Intl.Segmenter('zh', { granularity: 'word' }).segment(text), item => item.isWordLike ? item.segment : '').filter(Boolean) } },
       locales: { cn: { translations: { button: { buttonText: '搜索文档', buttonAriaLabel: '搜索文档' }, modal: { displayDetails: '显示详情', resetButtonTitle: '清除', backButtonTitle: '关闭', noResultsText: '未找到相关文档', footer: { selectText: '选择', navigateText: '切换', closeText: '关闭' } } } } }

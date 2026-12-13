@@ -1,9 +1,9 @@
 ---
-title: "介绍"
+title: "Astro 版 Solitude"
 description: "从模板开始，使用 Markdown 和 MDX 构建静态博客。"
 ---
 
-# 介绍
+# Astro 版 Solitude {#介绍}
 
 Astro Solitude 是可直接使用的博客模板，包含文章、分类、标签、特色页面、搜索与评论集成。
 
@@ -15,9 +15,9 @@ Astro Solitude 是可直接使用的博客模板，包含文章、分类、标�
 
 ## 主题实景
 
-![Astro Solitude 示例首页的桌面实景](/showcase/astro-home.webp)
+<ThemePreview edition="Astro" />
 
-首页将置顶文章、分类入口和文章列表排在一起。 [浏览 Astro 示例博客](https://astro-solitude.efu.me/)
+[浏览 Astro 示例博客](https://astro-solitude.efu.me/) · [查看示例文章](https://astro-solitude.efu.me/p/getting-started/)
 
 ## 文件位置
 

@@ -1,20 +1,23 @@
 ---
-title: "Introduction"
+title: "Solitude for Hexo"
 description: "Learn the Hexo requirements, file locations, and workflow."
 ---
 
-# Introduction
+# Solitude for Hexo {#introduction}
 
 Solitude 4 is a Hexo blog theme with posts, homepage modules, pages, search, and comment integrations.
 
 ## Related guides
 
-- [Installation](/docs/hexo/getting-started/installation) — Install the theme in a Hexo site and open your first preview.
-- [Upgrade to 4.0](/docs/hexo/getting-started/upgrade-v4) — Migrate a 3.x blog to 4.0 and review your settings and plugins.
+1. [Install Solitude](./installation) and [start the local preview](./first-run).
+2. [Configure your site](../configuration/site) and [write your first post](../content-writing/front-matter).
+3. [Build the static files](../deployment/build) and [choose a host](../deployment/hosting).
+
+[Upgrade to 4.0](./upgrade-v4) covers configuration and plugin changes for existing 3.x blogs.
 
 ## Theme preview
 
-![Desktop homepage of the Hexo Solitude demo](/showcase/hexo-home.webp)
+<ThemePreview edition="Hexo" />
 
 The demo features tutorials above the post feed, with the author profile and site information in the sidebar. [Visit the Hexo demo](https://solitude-demo.efu.me/)
 
@@ -32,6 +35,4 @@ The demo features tutorials above the post feed, with the author profile and sit
 | Posts and pages | `source/` |
 | Datasets | `source/_data/` |
 
-Start with installation. If upgrading from 3.x, merge configuration using the upgrade guide and preserve your own values.
-
-[Site configuration](../configuration/site) · [Build](../deployment/build) · [Hosting](../deployment/hosting) · [Theme repository](https://github.com/everfu/hexo-theme-solitude) · [Releases](https://github.com/everfu/hexo-theme-solitude/releases)
+[Theme repository](https://github.com/everfu/hexo-theme-solitude) · [Releases](https://github.com/everfu/hexo-theme-solitude/releases)

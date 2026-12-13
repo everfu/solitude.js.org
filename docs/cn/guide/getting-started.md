@@ -1,11 +1,12 @@
 ---
+editionTabs: true
 title: 快速开始
 description: 选择 Solitude 版本，准备环境，启动博客，写下第一篇文章并生成发布文件。
 ---
 
 # 快速开始
 
-本指南带你从一个博客项目走到可以发布的静态站点。选择一个版本，并在下文使用对应的文件路径和命令。
+本指南带你从一个博客项目走到可以发布的静态站点。在任意代码组选择版本，安装命令、目录结构、本地预览和构建步骤会一起切换。
 
 ## 在线体验 {#try-online}
 
@@ -102,6 +103,7 @@ my-blog/
 
 ```markdown [first-note.md]
 ---
+editionTabs: true
 title: 山间散步
 date: 2026-01-01
 tags: [日记]

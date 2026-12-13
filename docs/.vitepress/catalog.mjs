@@ -11,7 +11,7 @@ export const sidebar = {}
 
 function page(link, collection) {
   const markdown = readFileSync(docsDir + link + '.md', 'utf8')
-  const text = markdown.match(/^# (.+)$/m)[1]
+  const text = markdown.match(/^# (.+)$/m)[1].replace(/ \{#[^}]+\}$/, '')
   collection.set(link, { text, markdown })
   return { text, link }
 }

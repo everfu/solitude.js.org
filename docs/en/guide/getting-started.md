@@ -1,11 +1,12 @@
 ---
+editionTabs: true
 title: Getting started
 description: Install one edition of Solitude, preview your first post and build the files for hosting.
 ---
 
 # Getting started
 
-Choose one edition and follow its paths and commands throughout this guide.
+Choose your edition in any code group. The install commands, directory tree, preview and build steps switch together.
 
 ## Try a demo {#try-online}
 
@@ -102,6 +103,7 @@ Create `first-note.md` in the posts directory listed for your edition. All three
 
 ```markdown [first-note.md]
 ---
+editionTabs: true
 title: A walk in the hills
 date: 2026-01-01
 tags: [Journal]

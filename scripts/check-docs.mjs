@@ -4,6 +4,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { articles, docsDir, guides } from '../docs/.vitepress/catalog.mjs'
 import { aliases } from '../docs/.vitepress/static.mjs'
+import { versions, intro } from '../docs/.vitepress/versions.mjs'
 
 const dist = join(docsDir, '.vitepress/dist')
 const html = new Map()
@@ -25,6 +26,17 @@ for (const route of guides.keys()) {
 for (const locale of ['/cn', '/en']) {
   html.set(locale + '/', readFileSync(dist + locale + '/index.html', 'utf8'))
   html.set(locale + '/resources', readFileSync(dist + locale + '/resources.html', 'utf8'))
+  const home = html.get(locale + '/')
+  for (const { id } of versions) {
+    const base = (locale === '/cn' ? '/cn/docs/' : '/docs/') + id
+    for (const path of [intro, '/getting-started/installation', '/configuration/site', '/content-writing/front-matter', '/deployment/hosting']) {
+      assert(home.includes(`href="${base}${path}"`), `Missing homepage shortcut: ${base}${path}`)
+    }
+    for (const mode of ['home', 'article', 'mobile']) {
+      const file = `showcase/${id}-${mode}.webp`
+      assert(existsSync(join(dist, file)), 'Missing preview: ' + file)
+    }
+  }
 }
 for (const [from, to] of aliases) {
   assert(html.has(to), 'Invalid redirect: ' + from)

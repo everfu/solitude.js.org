@@ -1,20 +1,23 @@
 ---
-title: "Introduction"
+title: "Solitude for Hugo"
 description: "Learn the Hugo requirements, configuration, and workflow."
 ---
 
-# Introduction
+# Solitude for Hugo {#introduction}
 
 Solitude Hugo is a native Hugo blog theme with posts, pages, search, comments, and content shortcodes.
 
 ## Related guides
 
-- [Installation](/docs/hugo/getting-started/installation) — Set up Hugo and run the theme with its example site.
-- [Import from Hexo](/docs/hugo/migration/from-hexo) — Move posts from Hexo to Hugo while preserving their original URLs.
+1. [Install Solitude](./installation) and [start the local preview](./first-run).
+2. [Configure your site](../configuration/site) and [write your first post](../content-writing/front-matter).
+3. [Build the static files](../deployment/build) and [choose a host](../deployment/hosting).
+
+[Import from Hexo](../migration/from-hexo) to preserve old URLs when moving your blog.
 
 ## Theme preview
 
-![Desktop homepage of the Hugo Solitude demo](/showcase/hugo-home.webp)
+<ThemePreview edition="Hugo" />
 
 The featured area pairs covers with article titles. Category links lead readers into the post feed below. [Visit the Hugo demo](https://hugo-solitude.efu.me/)
 
@@ -32,6 +35,4 @@ Hugo **0.164.0+** and Git. Normal builds do not require Node.js.
 | Data / static assets | `data/` / `static/` |
 | Custom styles | `assets/css/custom.css` |
 
-Start with installation. Existing Hexo content needs configuration, field, and tag conversion.
-
-[Site configuration](../configuration/site) · [Build](../deployment/build) · [Hosting](../deployment/hosting) · [Theme repository](https://github.com/everfu/hugo-solitude) · [Releases](https://github.com/everfu/hugo-solitude/releases)
+[Theme repository](https://github.com/everfu/hugo-solitude) · [Releases](https://github.com/everfu/hugo-solitude/releases)

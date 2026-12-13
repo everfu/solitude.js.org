@@ -37,7 +37,10 @@ export async function emitStaticFiles(outDir, origin) {
   await write('_redirects', [...aliases].map(([from, to]) => `${from} ${to} 301!`).join('\n') + '\n')
   const index = ['# Solitude Docs']
   const full = []
-  for (const [route, { text, markdown }] of [...guides, ...articles]) {
+  for (const [route, { text, markdown: source }] of [...guides, ...articles]) {
+    // Keep component-based previews usable in the plain Markdown downloads.
+    const markdown = source.replace(/^<ThemePreview edition="(\w+)" \/>$/gm, (_, name) =>
+      `![${name} Solitude](${origin}/showcase/${name.toLowerCase()}-home.webp)`)
     await write(route + '.md', markdown)
     await write('llms.mdx' + route + '/content.md', markdown)
     index.push(`- [${text}](${origin}${route}.md)`)
