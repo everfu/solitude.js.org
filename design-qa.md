@@ -1,4 +1,6 @@
-# Solitude homepage visual QA
+# Former Next.js homepage visual QA
+
+This record describes the homepage before the VitePress migration (commit `1be413e`).
 
 The layout and pixel animation reference is https://www.fumadocs.dev/. The landing includes MIT-licensed components adapted from fuma-nama/fumadocs at 64d27a3538b537dc21a9bb1957f7a84718d525e7. Source and font licenses accompany the landing components.
 

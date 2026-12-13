@@ -1,50 +1,32 @@
 # Solitude Docs
 
-Solitude 的 Astro、Hugo 与 Hexo 中英文使用文档。默认进入 Astro，保留旧版链接。
+Solitude 博客主题的 VitePress 双语文档站。中文首页位于 `/cn/`，英文首页位于 `/en/`。
 
-| 版本 | 文档入口 | 主题仓库 | 在线预览 |
-| --- | --- | --- | --- |
-| Astro | [入门](content/docs/astro/getting-started/introduction.cn.mdx) | [astro-solitude](https://github.com/everfu/astro-solitude) | [演示](https://astro-solitude.efu.me/) |
-| Hugo | [入门](content/docs/hugo/getting-started/introduction.cn.mdx) | [hugo-solitude](https://github.com/everfu/hugo-solitude) | [演示](https://hugo-solitude.efu.me/) |
-| Hexo | [入门](content/docs/hexo/getting-started/introduction.cn.mdx) | [hexo-theme-solitude](https://github.com/everfu/hexo-theme-solitude) | [演示](https://solitude-demo.efu.me/) |
-
-## 文档内容
-
-按入门、配置、写作、特色页面、集成、部署、迁移与升级、常见问题和参考组织。使用指南保留步骤与完整示例，默认参数集中在参考页。
-
-- `*.mdx`：英文；`*.cn.mdx`：简体中文。
-- 每个目录的 `meta.json` / `meta.cn.json` 管理导航。
-- 三版配置与组件语法独立，以各主题源码为准。
-- `/docs` 默认 Astro；历史无版本路径继续映射到 Hexo。
+| 版本 | 中文指南 | 主题仓库 |
+| --- | --- | --- |
+| Astro | [从模板开始](docs/cn/docs/astro/getting-started/introduction.md) | [astro-solitude](https://github.com/everfu/astro-solitude) |
+| Hugo | [安装 Hugo 主题](docs/cn/docs/hugo/getting-started/introduction.md) | [hugo-solitude](https://github.com/everfu/hugo-solitude) |
+| Hexo | [接入 Hexo 博客](docs/cn/docs/hexo/getting-started/introduction.md) | [hexo-theme-solitude](https://github.com/everfu/hexo-theme-solitude) |
 
 ## 本地开发
 
-使用满足 Next.js 16 要求的 Node.js 与 pnpm。
+使用 Node.js 22.12+ 与 pnpm。安装依赖后启动开发服务器，打开终端显示的地址。
 
 ```sh
-pnpm install
+pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-默认访问 `http://localhost:3000`，中文入口为 `/cn`。
-
 ```sh
-pnpm docs:check   # 文档配对、导航、链接、锚点与旧地址
-pnpm types:check  # MDX、路由与类型
-pnpm lint
 pnpm build
-pnpm start
+pnpm docs:check
+pnpm preview
 ```
 
-## 项目结构
+Netlify 执行 `pnpm build`，发布 `docs/.vitepress/dist`。更换域名时设置 `SITE_URL`，供站点地图和 Markdown 索引使用。
 
-| 目录 | 内容 |
-| --- | --- |
-| `content/docs/{astro,hugo,hexo}` | 三版双语文档 |
-| `src/app` | 首页、文档路由、搜索与 AI 接口 |
-| `src/lib` | 版本配置、内容源与 SEO |
-| `public` | 图片与静态资源 |
+## 维护文档
 
-设置 `SITE_URL` 生成完整站点地址。AI 问答需要 `AI_GATEWAY_API_KEY` 与 `AI_GATEWAY_MODEL`，检索按当前文档版本过滤。普通搜索无需 AI 配置。
+中文正文放在 `docs/cn/docs`，英文正文放在 `docs/docs`。在 `docs/.vitepress/groups.json` 中维护阅读顺序，在 `docs/public` 中存放图片。构建会生成双语搜索索引、历史地址跳转、原始 Markdown 和 `llms.txt`、`llms-full.txt`。历史链接清单见 [MIGRATION.md](MIGRATION.md)。
 
-主题问题提交到对应主题仓库；本站负责文档与阅读界面。内容示例来源于各主题仓库；本站基于 [GPL-3.0](LICENSE)。
+本站采用 [GPL-3.0](LICENSE)。

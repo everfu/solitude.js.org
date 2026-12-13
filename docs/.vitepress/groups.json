@@ -1,0 +1,333 @@
+{
+  "astro/configuration": {
+    "en": "Configuration",
+    "cn": "配置",
+    "pages": [
+      "site",
+      "appearance",
+      "home",
+      "navigation",
+      "sidebar",
+      "posts",
+      "seo",
+      "advanced",
+      "browser-api"
+    ]
+  },
+  "astro/content-writing/components": {
+    "en": "MDX components",
+    "cn": "MDX 组件",
+    "pages": [
+      "text",
+      "disclosure",
+      "media",
+      "links",
+      "repositories",
+      "charts"
+    ]
+  },
+  "astro/content-writing": {
+    "en": "Writing",
+    "cn": "写作",
+    "pages": [
+      "front-matter",
+      "urls",
+      "media",
+      "components"
+    ]
+  },
+  "astro/deployment": {
+    "en": "Deployment",
+    "cn": "部署",
+    "pages": [
+      "build",
+      "hosting"
+    ]
+  },
+  "astro/faq": {
+    "en": "FAQ",
+    "cn": "常见问题",
+    "pages": [
+      "common",
+      "troubleshooting"
+    ]
+  },
+  "astro/features": {
+    "en": "Pages",
+    "cn": "特色页面",
+    "pages": [
+      "about",
+      "links",
+      "equipment",
+      "brevity",
+      "music",
+      "message",
+      "recent-comments",
+      "gallery"
+    ]
+  },
+  "astro/getting-started": {
+    "en": "Getting started",
+    "cn": "入门",
+    "pages": [
+      "introduction",
+      "installation",
+      "first-run"
+    ]
+  },
+  "astro/integrations/comments": {
+    "en": "Comments",
+    "cn": "评论",
+    "pages": [
+      "twikoo",
+      "waline",
+      "valine",
+      "artalk",
+      "giscus"
+    ]
+  },
+  "astro/integrations": {
+    "en": "Integrations",
+    "cn": "集成",
+    "pages": [
+      "search",
+      "comments"
+    ]
+  },
+  "astro/integrations/search": {
+    "en": "Search",
+    "cn": "搜索",
+    "pages": [
+      "local-search",
+      "algolia",
+      "docsearch"
+    ]
+  },
+  "astro/migration": {
+    "en": "Migration and updates",
+    "cn": "迁移与升级",
+    "pages": [
+      "from-hugo",
+      "updates"
+    ]
+  },
+  "astro/reference": {
+    "en": "Reference",
+    "cn": "参考",
+    "pages": [
+      "configuration",
+      "components"
+    ]
+  },
+  "hexo/configuration": {
+    "en": "Configuration",
+    "cn": "配置",
+    "pages": [
+      "site",
+      "navigation",
+      "home",
+      "sidebar",
+      "posts",
+      "seo",
+      "appearance",
+      "advanced",
+      "browser-api"
+    ]
+  },
+  "hexo/content-writing": {
+    "en": "Writing",
+    "cn": "写作",
+    "pages": [
+      "front-matter",
+      "tags-plugin"
+    ]
+  },
+  "hexo/deployment": {
+    "en": "Deployment",
+    "cn": "部署",
+    "pages": [
+      "build",
+      "hosting"
+    ]
+  },
+  "hexo/faq": {
+    "en": "FAQ",
+    "cn": "常见问题",
+    "pages": [
+      "common",
+      "troubleshooting"
+    ]
+  },
+  "hexo/features": {
+    "en": "Pages",
+    "cn": "特色页面",
+    "pages": [
+      "music",
+      "brevity",
+      "about",
+      "links",
+      "equipment",
+      "message",
+      "recent-comments",
+      "bangumi",
+      "gallery"
+    ]
+  },
+  "hexo/getting-started": {
+    "en": "Getting started",
+    "cn": "入门",
+    "pages": [
+      "introduction",
+      "installation",
+      "first-run"
+    ]
+  },
+  "hexo/integrations/comments": {
+    "en": "Comments",
+    "cn": "评论系统",
+    "pages": [
+      "twikoo",
+      "waline",
+      "valine",
+      "artalk",
+      "giscus"
+    ]
+  },
+  "hexo/integrations": {
+    "en": "Integrations",
+    "cn": "集成",
+    "pages": [
+      "search",
+      "comments"
+    ]
+  },
+  "hexo/integrations/search": {
+    "en": "Search",
+    "cn": "搜索",
+    "pages": [
+      "local-search",
+      "algolia",
+      "docsearch"
+    ]
+  },
+  "hexo/migration": {
+    "en": "Migration and updates",
+    "cn": "迁移与升级",
+    "pages": [
+      "../getting-started/upgrade-v4"
+    ]
+  },
+  "hexo/reference": {
+    "en": "Reference",
+    "cn": "参考",
+    "pages": [
+      "configuration",
+      "content"
+    ]
+  },
+  "hugo/configuration": {
+    "en": "Configuration",
+    "cn": "配置",
+    "pages": [
+      "site",
+      "appearance",
+      "home",
+      "navigation",
+      "sidebar",
+      "posts",
+      "seo",
+      "advanced",
+      "browser-api"
+    ]
+  },
+  "hugo/content-writing": {
+    "en": "Writing",
+    "cn": "写作",
+    "pages": [
+      "front-matter",
+      "shortcodes"
+    ]
+  },
+  "hugo/deployment": {
+    "en": "Deployment",
+    "cn": "部署",
+    "pages": [
+      "build",
+      "hosting"
+    ]
+  },
+  "hugo/faq": {
+    "en": "FAQ",
+    "cn": "常见问题",
+    "pages": [
+      "common",
+      "troubleshooting"
+    ]
+  },
+  "hugo/features": {
+    "en": "Pages",
+    "cn": "特色页面",
+    "pages": [
+      "about",
+      "links",
+      "equipment",
+      "music",
+      "message",
+      "brevity",
+      "recent-comments",
+      "gallery"
+    ]
+  },
+  "hugo/getting-started": {
+    "en": "Getting started",
+    "cn": "入门",
+    "pages": [
+      "introduction",
+      "installation",
+      "first-run"
+    ]
+  },
+  "hugo/integrations/comments": {
+    "en": "Comments",
+    "cn": "评论",
+    "pages": [
+      "twikoo",
+      "waline",
+      "valine",
+      "artalk",
+      "giscus"
+    ]
+  },
+  "hugo/integrations": {
+    "en": "Integrations",
+    "cn": "集成",
+    "pages": [
+      "search",
+      "comments"
+    ]
+  },
+  "hugo/integrations/search": {
+    "en": "Search",
+    "cn": "搜索",
+    "pages": [
+      "local-search",
+      "algolia",
+      "docsearch"
+    ]
+  },
+  "hugo/migration": {
+    "en": "Migration and updates",
+    "cn": "迁移与升级",
+    "pages": [
+      "from-hexo"
+    ]
+  },
+  "hugo/reference": {
+    "en": "Reference",
+    "cn": "参考",
+    "pages": [
+      "configuration",
+      "content"
+    ]
+  }
+}
