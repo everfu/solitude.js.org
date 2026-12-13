@@ -20,7 +20,16 @@ export default defineConfig({
   cleanUrls: true,
   markdown: { config: md => md.use(groupIconMdPlugin) },
   sitemap: { hostname: origin },
-  head: [['link', { rel: 'icon', href: '/favicon.ico' }], ['meta', { property: 'og:image', content: origin + '/showcase/astro-home.webp' }]],
+  head: [
+    ['link', { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/img/solitude/icon-16.png' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/img/solitude/icon-32.png' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', sizes: 'any', href: '/img/solitude/logo-tile.svg' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/img/solitude/icon-180.png' }],
+    ['link', { rel: 'mask-icon', href: '/img/solitude/mask.svg', color: '#333653' }],
+    ['link', { rel: 'manifest', href: '/manifest.json' }],
+    ['meta', { property: 'og:image', content: origin + '/img/solitude/icon-512.png' }],
+    ['meta', { property: 'og:image:alt', content: 'Solitude' }]
+  ],
   locales: {
     root: { label: 'English', link: '/en/', lang: 'en', description: 'Guides for the Astro, Hugo and Hexo editions of Solitude.', themeConfig: { nav: navigation(false), footer: {
       message: 'Released under the GPL-3.0 license.',
