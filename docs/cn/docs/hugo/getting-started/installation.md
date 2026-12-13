@@ -1,0 +1,42 @@
+---
+title: "安装"
+description: "将 Solitude 安装为 Hugo 主题，并启用主题需要的输出格式。"
+---
+
+# 安装
+
+## 准备站点
+
+安装 Git 和 Hugo **0.164.0+**，运行 `git --version` 和 `hugo version` 确认终端能找到它们。主题的样式和脚本随 Hugo 构建，无需安装 npm 依赖。[Hugo 安装说明](https://gohugo.io/installation/)
+
+已有博客可直接进入包含站点配置文件的 Git 仓库根目录。第一次建站可使用 YAML 格式创建空站点：
+
+```sh
+hugo new site my-blog --format yaml
+cd my-blog
+git init
+```
+
+## 添加主题
+
+```sh
+git submodule add https://github.com/everfu/hugo-solitude.git themes/solitude
+```
+
+要复现本指南的主题版本，执行 `git -C themes/solitude checkout 19ea1541811a353129d1466e233c4897be4b68d1`。将主题指针和 `.gitmodules` 一起提交到博客仓库。在另一台电脑检出博客后，运行 `git submodule update --init --recursive` 恢复主题。
+
+在站点自己的 `hugo.yaml` 合并下列字段；若用 TOML，则将相同字段合入已有配置。主题目录内的同名文件提供默认值。
+
+```yaml
+baseURL: https://example.org/
+title: 我的博客
+defaultContentLanguage: zh-cn
+locale: zh-CN
+theme: solitude
+outputs:
+  home: [HTML, RSS, Search, Links]
+```
+
+`Search` 和 `Links` 分别生成搜索索引和友链数据，主题已定义这两种格式。保存后按[首次运行](./first-run)创建文章。
+
+上游依据 · [README.md](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/README.md) · [theme.toml](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/theme.toml) · [hugo.yaml](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/hugo.yaml)
