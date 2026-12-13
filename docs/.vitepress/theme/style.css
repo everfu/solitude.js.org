@@ -52,20 +52,3 @@ SOFTWARE.
   filter: drop-shadow(-2px 4px 6px rgba(0, 0, 0, 0.2));
   padding: 1.125rem;
 }
-
-/* Keep all three home actions together on narrow screens. */
-@media (max-width: 26rem) {
-  .VPHero .actions .VPButton.medium {
-    padding-inline: clamp(.5rem, calc(10vw - 1.5rem), 1rem);
-  }
-}
-
-@media (max-width: 22rem) {
-  .VPHero .actions .action {
-    padding-inline: .2rem;
-  }
-
-  .VPHero .actions .VPButton.medium {
-    font-size: .8125rem;
-  }
-}

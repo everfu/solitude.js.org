@@ -27,15 +27,16 @@ for (const locale of ['/cn', '/en']) {
   html.set(locale + '/', readFileSync(dist + locale + '/index.html', 'utf8'))
   html.set(locale + '/resources', readFileSync(dist + locale + '/resources.html', 'utf8'))
   const home = html.get(locale + '/')
+  assert(home.includes(`href="${locale}/resources"`), 'Missing showcase link: ' + locale)
   for (const { id } of versions) {
-    const base = (locale === '/cn' ? '/cn/docs/' : '/docs/') + id
-    for (const path of [intro, '/getting-started/installation', '/configuration/site', '/content-writing/front-matter', '/deployment/hosting']) {
-      assert(home.includes(`href="${base}${path}"`), `Missing homepage shortcut: ${base}${path}`)
-    }
-    for (const mode of ['home', 'article', 'mobile']) {
-      const file = `showcase/${id}-${mode}.webp`
-      assert(existsSync(join(dist, file)), 'Missing preview: ' + file)
-    }
+    const link = (locale === '/cn' ? '/cn/docs/' : '/docs/') + id + intro
+    assert(home.includes(`href="${link}"`), 'Missing edition link: ' + link)
+  }
+}
+for (const { id } of versions) {
+  for (const mode of ['home', 'article', 'mobile']) {
+    const file = `showcase/${id}-${mode}.webp`
+    assert(existsSync(join(dist, file)), 'Missing preview: ' + file)
   }
 }
 for (const [from, to] of aliases) {

@@ -10,7 +10,6 @@ function navigation(cn) {
   return [
     { text: cn ? '指南' : 'Guide', link: guide + 'what-is-solitude', activeMatch: '^' + guide + '(what-is-solitude|getting-started)' },
     { text: cn ? '参考' : 'Reference', link: guide + 'reference', activeMatch: '/reference(/|$)' },
-    { text: cn ? '主题实景' : 'Showcase', link: cn ? '/cn/resources' : '/en/resources' },
     { text: cn ? '主题版本' : 'Editions', items: [
       { text: 'Astro', link: page => page.frontmatter.editions?.astro ?? '/docs/astro' },
       { text: 'Hugo', link: page => page.frontmatter.editions?.hugo ?? '/docs/hugo' },
