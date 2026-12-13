@@ -7,8 +7,7 @@ description: "配置 Hexo 规范元数据、Open Graph、站点验证、robots �
 
 ## 规范元数据
 
-```yaml
-# _config.yml
+```yaml [_config.yml]
 title: 我的博客
 subtitle: 笔记与项目
 description: 你的名字发布的文章
@@ -20,8 +19,7 @@ url: https://example.com
 
 ## Open Graph 与站点验证
 
-```yaml
-# _config.solitude.yml
+```yaml [_config.solitude.yml]
 OpenGraph:
   enable: true
   options:

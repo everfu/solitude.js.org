@@ -26,6 +26,6 @@ Hugo 版不会在运行时模拟已移除的 Hexo 字段。
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hugo/content-writing/front-matter)
+[Front Matter](/cn/docs/hugo/content-writing/front-matter)
 
 上游依据 · [exampleSite/content/posts/legacy-url.md](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/exampleSite/content/posts/legacy-url.md)

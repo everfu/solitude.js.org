@@ -30,4 +30,4 @@ When migrating, replace every `{% ... %}` Hexo tag with its Hugo shortcode equiv
 
 ## Related guides
 
-[Continue reading](/docs/hugo/reference/content)
+[Content reference](/docs/hugo/reference/content)

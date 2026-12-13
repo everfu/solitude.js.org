@@ -30,4 +30,4 @@ The first configured provider in `comment.use` supplies the data. Supported temp
 
 ## Related guides
 
-[Continue reading](/docs/hexo/configuration/navigation)
+[Navigation](/docs/hexo/configuration/navigation)

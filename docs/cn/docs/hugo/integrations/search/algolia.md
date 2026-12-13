@@ -9,7 +9,7 @@ description: "将 Solitude 搜索连接到 Algolia 索引。"
 
 先在主题之外创建并填充索引，再只公开浏览器可用的搜索凭据。
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     search:

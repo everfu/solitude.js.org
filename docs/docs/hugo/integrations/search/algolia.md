@@ -7,7 +7,7 @@ description: "Connect Solitude search to an Algolia index."
 
 Create and populate the index outside the theme, then expose only browser-safe search credentials.
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     search:

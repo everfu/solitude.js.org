@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
-import { articles, docsDir } from '../docs/.vitepress/catalog.mjs'
+import { articles, docsDir, guides } from '../docs/.vitepress/catalog.mjs'
 import { aliases } from '../docs/.vitepress/static.mjs'
 
 const dist = join(docsDir, '.vitepress/dist')
@@ -15,6 +15,11 @@ for (const prefix of ['/docs', '/cn/docs']) {
 for (const route of articles.keys()) {
   const twin = route.startsWith('/cn/') ? route.slice(3) : '/cn' + route
   assert(articles.has(twin), 'Missing translation: ' + route)
+  html.set(route, readFileSync(dist + route + '.html', 'utf8'))
+}
+for (const route of guides.keys()) {
+  const twin = route.startsWith('/cn/') ? route.replace('/cn/', '/en/') : route.replace('/en/', '/cn/')
+  assert(guides.has(twin), 'Missing guide translation: ' + route)
   html.set(route, readFileSync(dist + route + '.html', 'utf8'))
 }
 for (const locale of ['/cn', '/en']) {
@@ -43,4 +48,4 @@ for (const [route, body] of html) {
     links++
   }
 }
-console.log(`${articles.size} articles, ${aliases.size} redirects, ${links} internal links checked.`)
+console.log(`${articles.size} articles, ${guides.size} guide pages, ${aliases.size} redirects, ${links} internal links checked.`)

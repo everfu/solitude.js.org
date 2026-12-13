@@ -17,8 +17,7 @@ comment: true
 
 A configured global provider enables the comment widget. The wall also needs `theme.envelope.enable`; its aggregation currently uses the Valine API:
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

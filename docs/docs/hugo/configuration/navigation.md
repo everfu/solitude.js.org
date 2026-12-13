@@ -9,7 +9,7 @@ description: "Build Hugo menus and configure Solitude navigation actions."
 
 Define primary destinations with Hugo's menu configuration. Use absolute URLs for external links and site-relative paths for local pages.
 
-```yaml
+```yaml [hugo.yaml]
 menus:
   main:
     - name: Home

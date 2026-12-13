@@ -40,4 +40,4 @@ Feature pages also use `type`, `data`, `banner`, and page-specific fields docume
 
 ## Related guides
 
-[Continue reading](/docs/hexo/reference/content)
+[Content reference](/docs/hexo/reference/content)

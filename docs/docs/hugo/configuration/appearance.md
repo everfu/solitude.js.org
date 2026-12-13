@@ -7,7 +7,7 @@ description: "Control theme colors, display mode, fonts, loading, highlighting, 
 
 ## Colors and display mode
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     theme_color:

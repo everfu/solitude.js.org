@@ -7,8 +7,7 @@ description: "配置站点地址，生成规范链接与订阅输出。"
 
 将示例中的字段合并到现有 `site.config.ts`，保留自己的内容。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

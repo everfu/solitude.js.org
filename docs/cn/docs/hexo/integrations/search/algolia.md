@@ -9,7 +9,7 @@ description: "将 Solitude 4 搜索界面连接到 Hexo Algolia 索引。"
 
 先创建 Algolia 应用，并通过 Hexo Algolia 插件上传索引。索引凭据写在 Hexo `_config.yml`：
 
-```yaml
+```yaml [_config.yml]
 algolia:
   appId: your-app-id
   apiKey: your-search-only-key
@@ -18,7 +18,7 @@ algolia:
 
 在 `_config.solitude.yml` 中启用主题界面：
 
-```yaml
+```yaml [_config.solitude.yml]
 search:
   enable: true
   type: algolia

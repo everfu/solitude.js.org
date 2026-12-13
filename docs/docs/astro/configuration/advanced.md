@@ -7,8 +7,7 @@ description: "Add custom resources and enable optional features."
 
 Merge the example fields into your existing `site.config.ts`, keeping your own content.
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

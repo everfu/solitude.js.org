@@ -11,7 +11,7 @@ description: "将 Twikoo 配置为 Solitude 4 顶层评论服务。"
 
 编辑博客根目录的 `_config.solitude.yml`。将 `comment` 和服务配置分别放在文件顶层，再重新启动 Hexo。示例按 HTTPS 服务地址填写 `envId`。使用云开发环境时，按实际环境填写 ID 和相应地区。
 
-```yaml
+```yaml [_config.solitude.yml]
 comment:
   use: twikoo
   commentBarrage: false

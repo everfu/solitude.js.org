@@ -6,7 +6,7 @@ description: "Connect the Solitude 4 search UI to a Hexo Algolia index."
 # Algolia Search
 Create an Algolia application and populate its index using a Hexo Algolia plugin. The index credentials belong in Hexo `_config.yml`:
 
-```yaml
+```yaml [_config.yml]
 algolia:
   appId: your-app-id
   apiKey: your-search-only-key
@@ -15,7 +15,7 @@ algolia:
 
 Enable the theme UI in `_config.solitude.yml`:
 
-```yaml
+```yaml [_config.solitude.yml]
 search:
   enable: true
   type: algolia

@@ -7,7 +7,7 @@ description: "Configure Valine comments, visitors, and recent-comment data."
 
 ## Configuration
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:

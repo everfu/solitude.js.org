@@ -34,4 +34,4 @@ The built-in page does not read a music data file. The configured Meting API and
 
 ## Related guides
 
-[Continue reading](/docs/hexo/configuration/navigation)
+[Navigation](/docs/hexo/configuration/navigation)

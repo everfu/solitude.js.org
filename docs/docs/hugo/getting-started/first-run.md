@@ -44,4 +44,4 @@ Verify the home page, post, taxonomies, RSS, `search.xml`, and `links.json`. If 
 
 ## Related guides
 
-[Continue reading](/docs/hugo/deployment/build)
+[Build and URLs](/docs/hugo/deployment/build)

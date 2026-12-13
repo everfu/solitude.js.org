@@ -11,7 +11,7 @@ description: "配置 Valine 评论、访问量和最新评论数据。"
 
 在博客根目录编辑 `hugo.yaml`，将以下字段合并到已有的 `params.solitude`。先用 `comment.use` 选定服务，再填写同一层级的服务配置。把 `appId`、`appKey` 换成同一个应用的客户端标识，`serverURLs` 按应用的实际服务域名填写。
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:

@@ -7,8 +7,7 @@ icon: "Globe"
 # Site Configuration
 Hexo owns canonical site metadata. Solitude owns the mark displayed by the theme.
 
-```yaml
-# _config.yml
+```yaml [_config.yml]
 title: My Blog
 subtitle: Notes and projects
 author: Your Name

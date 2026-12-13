@@ -7,7 +7,7 @@ description: "为首页、文章和特色页面安排侧栏模块。"
 
 ## 模块顺序
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     aside:

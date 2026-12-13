@@ -5,7 +5,7 @@ icon: "PanelRight"
 ---
 
 # Sidebar
-```yaml
+```yaml [_config.solitude.yml]
 aside:
   home:
     noSticky: "about"

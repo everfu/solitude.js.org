@@ -27,4 +27,4 @@ Include the Hugo version, Solitude commit, reduced configuration, affected URL, 
 
 ## Related guides
 
-[Continue reading](/docs/hugo/deployment/build)
+[Build and URLs](/docs/hugo/deployment/build)

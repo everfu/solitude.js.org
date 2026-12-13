@@ -13,7 +13,7 @@ description: "将 Waline 配置为 Solitude 4 顶层评论服务。"
 
 把 `envId` 改为 Waline 服务地址。
 
-```yaml
+```yaml [_config.solitude.yml]
 comment:
   use: waline
   commentBarrage: false

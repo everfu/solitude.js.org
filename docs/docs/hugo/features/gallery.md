@@ -21,4 +21,4 @@ Use `gallery` as the container, `galleryItem` for each image, and `galleryGroup`
 
 ## Related guides
 
-[Continue reading](/docs/hugo/configuration/navigation)
+[Navigation](/docs/hugo/configuration/navigation)

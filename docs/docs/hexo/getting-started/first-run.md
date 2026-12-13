@@ -26,4 +26,4 @@ After the base site works, configure identity, navigation, the homepage, the sid
 
 ## Related guides
 
-[Continue reading](/docs/hexo/deployment/build)
+[Build and URLs](/docs/hexo/deployment/build)

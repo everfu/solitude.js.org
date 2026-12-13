@@ -27,4 +27,4 @@ description: "排查构建失败、资源缺失、搜索输出和运行时重复
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hugo/deployment/build)
+[构建与地址](/cn/docs/hugo/deployment/build)

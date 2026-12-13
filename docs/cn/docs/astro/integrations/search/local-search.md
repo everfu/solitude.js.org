@@ -7,8 +7,7 @@ description: "无需账号，读取构建生成的搜索数据。"
 
 模板会把文章编入 `/search.xml`，默认预先加载索引。若希望读者打开搜索时才下载，在根目录 `site.config.ts` 中把 `theme.search.local.preload` 改成 `false`，如下所示。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

@@ -9,7 +9,7 @@ description: "配置 Algolia DocSearch 界面。"
 
 当站点已经由 Algolia DocSearch 索引抓取时，可启用 DocSearch。
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     search:

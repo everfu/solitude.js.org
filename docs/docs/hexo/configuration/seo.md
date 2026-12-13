@@ -8,8 +8,7 @@ icon: "SearchCheck"
 
 ## Canonical metadata
 
-```yaml
-# _config.yml
+```yaml [_config.yml]
 title: My Blog
 subtitle: Notes and projects
 description: Articles by Your Name
@@ -21,8 +20,7 @@ Use the final production origin. Post titles, descriptions, dates, covers, tags,
 
 ## Open Graph and verification
 
-```yaml
-# _config.solitude.yml
+```yaml [_config.solitude.yml]
 OpenGraph:
   enable: true
   options:

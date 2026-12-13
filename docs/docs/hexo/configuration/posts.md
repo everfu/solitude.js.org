@@ -5,7 +5,7 @@ icon: "FileText"
 ---
 
 # Posts
-```yaml
+```yaml [_config.solitude.yml]
 post:
   default:
     cover:

@@ -49,4 +49,4 @@ Image entries may be strings or objects with `url` and `alt`. Video entries supp
 
 ## Related guides
 
-[Continue reading](/docs/hexo/configuration/navigation)
+[Navigation](/docs/hexo/configuration/navigation)

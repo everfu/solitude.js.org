@@ -7,7 +7,7 @@ description: "配置首页横幅、推荐分组和文章列表。"
 
 ## 首页顶部
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     hometop:

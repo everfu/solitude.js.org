@@ -33,4 +33,4 @@ The plugin also accepts `site`, `date`, `platform`, `background`, `titlecolor`, 
 
 ## Related guides
 
-[Continue reading](/docs/hexo/configuration/navigation)
+[Navigation](/docs/hexo/configuration/navigation)

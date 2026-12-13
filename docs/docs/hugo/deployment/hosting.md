@@ -13,7 +13,7 @@ Import the site repository, select Hugo **0.164.0+**, build with `hugo --gc --mi
 
 Set the published URL in your site repository, select GitHub Actions under Settings → Pages, and create `.github/workflows/deploy.yml`:
 
-```yaml
+```yaml [.github/workflows/deploy.yml]
 name: Deploy
 on:
   push:

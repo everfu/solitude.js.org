@@ -7,7 +7,7 @@ description: "配置菜单、分组、右侧按钮和右键菜单。"
 
 ## 导航栏
 
-```yaml
+```yaml [_config.solitude.yml]
 nav:
   group:
     项目:
@@ -31,7 +31,7 @@ nav:
 
 ## 右键菜单
 
-```yaml
+```yaml [_config.solitude.yml]
 right_menu:
   enable: true
   ctrlOriginalMenu: true

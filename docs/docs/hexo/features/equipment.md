@@ -19,8 +19,7 @@ aside: false
 ---
 ```
 
-```yaml
-# source/_data/equipment.yml
+```yaml [source/_data/equipment.yml]
 - class_name: Computers
   description: Development machines
   equipment_list:
@@ -35,4 +34,4 @@ External `link` values open in a new tab; local links stay within the site. A co
 
 ## Related guides
 
-[Continue reading](/docs/hexo/configuration/navigation)
+[Navigation](/docs/hexo/configuration/navigation)

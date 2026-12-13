@@ -7,8 +7,7 @@ description: "Configure the music page and persistent player separately."
 
 The music hall at `/music/` is disabled by default. Merge this configuration and keep your other menus:
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

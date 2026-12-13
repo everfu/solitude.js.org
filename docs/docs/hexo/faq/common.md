@@ -27,4 +27,4 @@ No. The guides use third-party Hexo plugins. Their generated markup, APIs, and c
 
 ## Related guides
 
-[Continue reading](/docs/hexo/deployment/build)
+[Build and URLs](/docs/hexo/deployment/build)

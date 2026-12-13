@@ -32,4 +32,4 @@ hugo --gc --minify
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hugo/deployment/build)
+[构建与地址](/cn/docs/hugo/deployment/build)

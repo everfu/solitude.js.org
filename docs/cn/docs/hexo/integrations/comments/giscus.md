@@ -11,7 +11,7 @@ Giscus 将每篇文章的讨论保存在 GitHub Discussions。先为公开仓库
 
 编辑博客根目录的 `_config.solitude.yml`。将 `comment` 和服务配置分别放在文件顶层，再重新启动 Hexo。`repo` 填 `拥有者/仓库名`。从配置页分别复制仓库 ID 和分类 ID 到 `repo_id` 与 `category_id`。
 
-```yaml
+```yaml [_config.solitude.yml]
 comment:
   use: giscus
   commentBarrage: false

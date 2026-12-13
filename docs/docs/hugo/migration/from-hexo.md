@@ -26,4 +26,4 @@ The Hugo edition intentionally does not emulate removed Hexo fields at runtime.
 
 ## Related guides
 
-[Continue reading](/docs/hugo/content-writing/front-matter)
+[Front Matter](/docs/hugo/content-writing/front-matter)

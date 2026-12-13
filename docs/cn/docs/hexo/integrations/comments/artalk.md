@@ -13,7 +13,7 @@ description: "将 Artalk 配置为 Solitude 4 顶层评论服务。"
 
 将 `server` 改为 Artalk 服务地址，把 `site` 改成后台使用的站点名。
 
-```yaml
+```yaml [_config.solitude.yml]
 comment:
   use: artalk
   commentBarrage: false

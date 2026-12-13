@@ -19,7 +19,7 @@ description: "发布到托管平台或静态服务器。"
 
 示例使用 `main` 分支和 Node.js 22；如博客默认分支或 Node.js 版本不同，请同步调整。按[构建与地址](./build)设置发布路径，在 Settings → Pages 选择 GitHub Actions，创建 `.github/workflows/deploy.yml`：
 
-```yaml
+```yaml [.github/workflows/deploy.yml]
 name: Deploy
 on:
   push:

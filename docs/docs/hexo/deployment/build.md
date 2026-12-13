@@ -19,7 +19,7 @@ Publish `public/`; `hexo server` is for local preview.
 
 Set the URL in the blog root `_config.yml`:
 
-```yaml
+```yaml [_config.yml]
 url: https://example.com/blog
 root: /blog/
 ```

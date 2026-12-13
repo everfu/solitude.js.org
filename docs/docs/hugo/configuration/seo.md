@@ -9,7 +9,7 @@ description: "Configure canonical site URLs, metadata, feeds, sitemap, robots, a
 
 Set an accurate production `baseURL`, site title, language, and per-page `title` and `description`. Hugo generates canonical URLs, RSS, Sitemap, and robots output from the site model.
 
-```yaml
+```yaml [hugo.yaml]
 baseURL: https://example.com/
 title: My Blog
 enableRobotsTXT: true

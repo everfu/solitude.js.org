@@ -29,4 +29,4 @@ The page has no `message.yml` data source. Its content comes from the active Twi
 
 ## Related guides
 
-[Continue reading](/docs/hexo/configuration/navigation)
+[Navigation](/docs/hexo/configuration/navigation)

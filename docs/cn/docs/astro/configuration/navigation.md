@@ -7,8 +7,7 @@ description: "配置菜单、嵌套项和内部链接。"
 
 将示例中的字段合并到现有 `site.config.ts`，保留自己的内容。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

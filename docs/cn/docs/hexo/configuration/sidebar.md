@@ -5,7 +5,7 @@ description: "配置侧栏组合、作者信息、目录、标签和站点统计
 
 # 侧边栏
 
-```yaml
+```yaml [_config.solitude.yml]
 aside:
   home:
     noSticky: "about"

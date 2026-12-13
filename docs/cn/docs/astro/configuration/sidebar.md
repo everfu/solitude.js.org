@@ -7,8 +7,7 @@ description: "分别设置首页、文章和页面侧栏。"
 
 将示例中的字段合并到现有 `site.config.ts`，保留自己的内容。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

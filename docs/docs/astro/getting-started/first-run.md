@@ -9,8 +9,7 @@ description: "Set your site identity, write a post, and check the build."
 
 Edit `site.config.ts`:
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

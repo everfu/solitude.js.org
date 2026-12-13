@@ -7,7 +7,7 @@ description: "Connect Twikoo to Solitude posts and feature pages."
 
 ## Configuration
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:

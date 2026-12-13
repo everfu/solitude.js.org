@@ -46,4 +46,4 @@ Keep reusable structured content in `data/*.yaml`; keep article-specific present
 
 ## Related guides
 
-[Continue reading](/docs/hugo/reference/content)
+[Content reference](/docs/hugo/reference/content)

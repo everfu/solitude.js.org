@@ -9,8 +9,7 @@ Deploy Twikoo and use its public environment URL; set `region` when needed.
 
 ## Theme configuration
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

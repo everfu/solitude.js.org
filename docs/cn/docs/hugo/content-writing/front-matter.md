@@ -47,6 +47,6 @@ aliases: [/kit/]
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hugo/reference/content)
+[内容参考](/cn/docs/hugo/reference/content)
 
 上游依据 · [exampleSite/content/posts/shortcodes.md](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/exampleSite/content/posts/shortcodes.md) · [exampleSite/content/posts/feature-pages.md](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/exampleSite/content/posts/feature-pages.md)

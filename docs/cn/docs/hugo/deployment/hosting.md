@@ -15,7 +15,7 @@ description: "发布到托管平台或静态服务器。"
 
 在自己的站点仓库设置发布地址，在 Settings → Pages 选择 GitHub Actions，创建 `.github/workflows/deploy.yml`：
 
-```yaml
+```yaml [.github/workflows/deploy.yml]
 name: Deploy
 on:
   push:

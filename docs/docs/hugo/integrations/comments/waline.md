@@ -7,7 +7,7 @@ description: "Connect a Waline server and optional page-view integration."
 
 ## Configuration
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:

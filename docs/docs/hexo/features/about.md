@@ -43,4 +43,4 @@ Optional top-level blocks include `skills`, `careers`, `personalities`, `game`, 
 
 ## Related guides
 
-[Continue reading](/docs/hexo/configuration/navigation)
+[Navigation](/docs/hexo/configuration/navigation)

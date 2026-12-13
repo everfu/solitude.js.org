@@ -18,7 +18,7 @@ Publish `public/`. To preview the theme repository example, run `hugo server --s
 
 Set the full `baseURL` in site `hugo.yaml`, including the deployment subdirectory:
 
-```yaml
+```yaml [hugo.yaml]
 baseURL: https://example.com/blog/
 languageCode: zh-CN
 title: My blog

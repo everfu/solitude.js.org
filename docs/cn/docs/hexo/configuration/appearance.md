@@ -5,7 +5,7 @@ description: "配置 v4 颜色、显示模式、字体、加载效果、代码�
 
 # 外观配置
 
-```yaml
+```yaml [_config.solitude.yml]
 theme_color:
   dark: "#ffc848"
   light: "#425AEF"

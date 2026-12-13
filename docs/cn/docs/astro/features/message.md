@@ -17,8 +17,7 @@ comment: true
 
 全局评论服务配置后，页面可显示评论框。留言墙额外需要 `theme.envelope.enable`；聚合动画目前使用 Valine API：
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

@@ -9,7 +9,7 @@ description: "使用 Hugo Menus 构建菜单，并配置 Solitude 导航操作�
 
 使用 Hugo 菜单配置主要入口。外部链接使用完整 URL，站内页面使用站点相对路径。
 
-```yaml
+```yaml [hugo.yaml]
 menus:
   main:
     - name: 首页

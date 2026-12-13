@@ -7,7 +7,7 @@ description: "Configure the home banner, recommendation groups, and post list."
 
 ## Home top area
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     hometop:

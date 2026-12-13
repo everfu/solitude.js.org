@@ -47,4 +47,4 @@ When the total link count exceeds the non-negative integer threshold, v4 renders
 
 ## Related guides
 
-[Continue reading](/docs/hexo/configuration/navigation)
+[Navigation](/docs/hexo/configuration/navigation)

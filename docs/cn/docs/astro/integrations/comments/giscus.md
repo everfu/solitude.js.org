@@ -11,8 +11,7 @@ Giscus 将每篇文章的讨论保存在 GitHub Discussions。先为公开仓库
 
 打开博客根目录的 `site.config.ts`，把下面的 `comment` 和服务配置合并到现有的 `theme` 对象里，保留已有菜单和站点设置。`repo` 填 `拥有者/仓库名`。从配置页分别复制仓库 ID 和分类 ID 到 `repo_id` 与 `category_id`。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

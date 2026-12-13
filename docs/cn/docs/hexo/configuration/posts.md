@@ -5,7 +5,7 @@ description: "配置文章默认值、元信息、分享、过期提醒和相关
 
 # 文章配置
 
-```yaml
+```yaml [_config.solitude.yml]
 post:
   default:
     cover:

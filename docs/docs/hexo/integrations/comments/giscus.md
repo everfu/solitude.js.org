@@ -6,7 +6,7 @@ description: "Configure Giscus as a top-level Solitude 4 comment provider."
 # Giscus Comments
 Configure shared behavior and select the provider in `_config.solitude.yml`:
 
-```yaml
+```yaml [_config.solitude.yml]
 comment:
   use: giscus
   commentBarrage: false

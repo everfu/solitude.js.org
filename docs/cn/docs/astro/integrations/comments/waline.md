@@ -11,8 +11,7 @@ description: "配置评论服务并启用页面评论。"
 
 打开博客根目录的 `site.config.ts`，把下面的 `comment` 和服务配置合并到现有的 `theme` 对象里，保留已有菜单和站点设置。把 `serverURL` 改为 Waline 服务地址。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

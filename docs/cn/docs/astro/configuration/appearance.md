@@ -7,8 +7,7 @@ description: "调整颜色、显示模式、字体和自定义样式。"
 
 将示例中的字段合并到现有 `site.config.ts`，保留自己的内容。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

@@ -20,7 +20,7 @@ Enable `params.solitude.music` with a playlist ID, provider, type, volume, mutex
 
 ## Example
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     music:
@@ -34,4 +34,4 @@ params:
 
 ## Related guides
 
-[Continue reading](/docs/hugo/configuration/navigation)
+[Navigation](/docs/hugo/configuration/navigation)

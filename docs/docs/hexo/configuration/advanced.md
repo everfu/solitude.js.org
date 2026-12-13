@@ -8,7 +8,7 @@ icon: "SlidersHorizontal"
 
 ## Content and rendering
 
-```yaml
+```yaml [_config.solitude.yml]
 wordcount: true
 mermaid: true
 chart: false
@@ -23,7 +23,7 @@ Word counts require `hexo-wordcount`. With `katex.per_page: false`, enable formu
 
 ## PWA and injection
 
-```yaml
+```yaml [_config.solitude.yml]
 pwa:
   enable: true
   manifest: /manifest.json
@@ -47,7 +47,7 @@ Custom scripts must follow the Solitude 4 lifecycle guidance in [Browser API](/d
 
 `console`, `keyboard`, `rightside`, `footer`, `translate`, `memorial`, and `google_adsense` are optional top-level sections. Start from their complete block in the v4 default configuration instead of inventing partial nested keys.
 
-```yaml
+```yaml [_config.solitude.yml]
 CDN:
   internal: local # local / cdnjs / jsdelivr / unpkg / custom
   third_party: custom

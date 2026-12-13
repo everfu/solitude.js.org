@@ -31,7 +31,7 @@ outputs: [HTML]
 
 **指定数据地址。** 如果博客发布在域名根路径，将下面的 `stats` 合并到 `hugo.yaml` 中已有的 `params.solitude` 下：
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     stats:

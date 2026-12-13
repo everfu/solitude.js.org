@@ -7,7 +7,7 @@ description: "Generate and use the built-in Hugo search index."
 
 Local search requires no external account. Keep the custom `Search` output enabled so Hugo generates `/search.xml`.
 
-```yaml
+```yaml [hugo.yaml]
 outputs:
   home: [HTML, RSS, Search, Links]
 

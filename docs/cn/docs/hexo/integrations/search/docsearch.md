@@ -9,7 +9,7 @@ description: "在 Solitude 4 中配置现有 Algolia DocSearch 索引。"
 
 DocSearch 需要已获批准或自托管的爬虫，并且索引已经存在。`_config.solitude.yml` 中只填写公开搜索凭据：
 
-```yaml
+```yaml [_config.solitude.yml]
 search:
   enable: true
   type: docsearch

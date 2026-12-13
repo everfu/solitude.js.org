@@ -9,7 +9,7 @@ description: "配置顶部横幅、推荐位、分组和文章列表。"
 
 把下面的区块合并到博客根目录 `_config.solitude.yml`。发布版支持一个推荐位。[发布版首页配置](https://github.com/everfu/hexo-theme-solitude/blob/v4.0.0/_config.yml#L69)
 
-```yaml
+```yaml [_config.solitude.yml]
 hometop:
   enable: true
   banner:
@@ -43,7 +43,7 @@ index_post_list:
 
 提交 `982b29d` 将推荐位改成列表。使用这个提交时，按下面的结构填写，每项的 `order` 控制排列顺序。[开发快照配置](https://github.com/everfu/hexo-theme-solitude/blob/982b29d26bf7f7f2636263de62b757e299f3806f/_config.yml#L69)
 
-```yaml
+```yaml [_config.solitude.yml]
 hometop:
   enable: true
   recommendList:

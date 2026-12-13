@@ -11,7 +11,7 @@ description: "连接 Waline 服务并按需启用浏览量。"
 
 在博客根目录编辑 `hugo.yaml`，将以下字段合并到已有的 `params.solitude`。先用 `comment.use` 选定服务，再填写同一层级的服务配置。把 `serverURL` 改为 Waline 服务地址。
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:

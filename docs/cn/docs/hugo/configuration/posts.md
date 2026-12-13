@@ -7,7 +7,7 @@ description: "配置文章元数据、封面、版权、分享、相关文章和
 
 ## 默认值与元数据
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     post:

@@ -27,4 +27,4 @@ Front Matter 使用 `comment`。Solitude 不读取复数 `comments`。`twikoo`�
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hexo/deployment/build)
+[构建与地址](/cn/docs/hexo/deployment/build)

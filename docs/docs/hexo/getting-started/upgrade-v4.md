@@ -57,4 +57,4 @@ Test repeated PJAX navigation through the homepage, a post, archives, links, and
 
 ## Related guides
 
-[Continue reading](/docs/hexo/deployment/build)
+[Build and URLs](/docs/hexo/deployment/build)

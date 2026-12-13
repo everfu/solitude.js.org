@@ -9,8 +9,7 @@ Deploy Artalk; keep `site` consistent with the server site name.
 
 ## Theme configuration
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

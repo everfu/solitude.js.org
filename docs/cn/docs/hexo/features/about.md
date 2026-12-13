@@ -44,4 +44,4 @@ motto:
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hexo/configuration/navigation)
+[导航菜单](/cn/docs/hexo/configuration/navigation)

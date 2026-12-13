@@ -37,4 +37,4 @@ When reporting a problem, include the Solitude version, Hexo and Node versions, 
 
 ## Related guides
 
-[Continue reading](/docs/hexo/deployment/build)
+[Build and URLs](/docs/hexo/deployment/build)

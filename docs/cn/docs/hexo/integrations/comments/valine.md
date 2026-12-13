@@ -13,7 +13,7 @@ description: "将 Valine 配置为 Solitude 4 顶层评论服务。"
 
 把 `appId`、`appKey` 换成同一个应用的客户端标识，`serverURLs` 按应用的实际服务域名填写。
 
-```yaml
+```yaml [_config.solitude.yml]
 comment:
   use: valine
   commentBarrage: false

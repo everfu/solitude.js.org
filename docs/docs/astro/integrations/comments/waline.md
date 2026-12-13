@@ -9,8 +9,7 @@ Deploy Waline and allow your blog domain on the server.
 
 ## Theme configuration
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

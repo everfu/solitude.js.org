@@ -6,7 +6,7 @@ description: "Configure an existing Algolia DocSearch index in Solitude 4."
 # DocSearch
 DocSearch requires an approved or self-hosted crawler and a populated index. Configure only the public search credentials in `_config.solitude.yml`:
 
-```yaml
+```yaml [_config.solitude.yml]
 search:
   enable: true
   type: docsearch

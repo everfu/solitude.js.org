@@ -14,10 +14,10 @@ hero:
   actions:
     - theme: brand
       text: What is Solitude?
-      link: /docs/astro/getting-started/introduction
+      link: /en/guide/what-is-solitude
     - theme: alt
       text: Quickstart
-      link: /docs/astro/getting-started/installation
+      link: /en/guide/getting-started
     - theme: alt
       text: GitHub
       link: https://github.com/everfu/solitude.js.org

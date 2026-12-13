@@ -7,7 +7,7 @@ description: "Use GitHub Discussions as the Solitude comment backend."
 
 ## Configuration
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:

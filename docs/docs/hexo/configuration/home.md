@@ -5,7 +5,7 @@ icon: "House"
 ---
 
 # Homepage
-```yaml
+```yaml [_config.solitude.yml]
 hometop:
   enable: true
   banner:

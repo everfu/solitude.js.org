@@ -7,8 +7,7 @@ description: "Configure the aggregation page and sidebar."
 
 The built-in route is `/recentcomments/`; its page type is singular `recentcomment`. The page, sidebar, and post participant avatars currently use the Valine API.
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

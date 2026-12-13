@@ -14,10 +14,10 @@ hero:
   actions:
     - theme: brand
       text: 什么是 Solitude？
-      link: /cn/docs/astro/getting-started/introduction
+      link: /cn/guide/what-is-solitude
     - theme: alt
       text: 快速开始
-      link: /cn/docs/astro/getting-started/installation
+      link: /cn/guide/getting-started
     - theme: alt
       text: GitHub
       link: https://github.com/everfu/solitude.js.org

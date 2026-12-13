@@ -31,4 +31,4 @@ comment: true
 
 ## Related guides
 
-[Continue reading](/docs/hugo/configuration/navigation)
+[Navigation](/docs/hugo/configuration/navigation)

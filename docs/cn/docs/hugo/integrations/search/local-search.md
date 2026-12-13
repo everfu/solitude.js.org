@@ -7,7 +7,7 @@ description: "生成并使用 Hugo 内建搜索索引。"
 
 本地搜索分两步：Hugo 在构建时把文章写进 XML，Solitude 在读者打开搜索框时读取这份文件。在博客根目录的 `hugo.yaml` 合并下面两段配置，保留其他已有的输出格式和主题参数。
 
-```yaml
+```yaml [hugo.yaml]
 outputs:
   home: [HTML, RSS, Search, Links]
 

@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
-import { articles } from './catalog.mjs'
+import { articles, guides } from './catalog.mjs'
 import { versions, intro } from './versions.mjs'
 import { legacy } from './legacy.mjs'
 
@@ -37,7 +37,7 @@ export async function emitStaticFiles(outDir, origin) {
   await write('_redirects', [...aliases].map(([from, to]) => `${from} ${to} 301!`).join('\n') + '\n')
   const index = ['# Solitude Docs']
   const full = []
-  for (const [route, { text, markdown }] of articles) {
+  for (const [route, { text, markdown }] of [...guides, ...articles]) {
     await write(route + '.md', markdown)
     await write('llms.mdx' + route + '/content.md', markdown)
     index.push(`- [${text}](${origin}${route}.md)`)

@@ -9,7 +9,7 @@ description: "发布到 GitHub Pages、Netlify、Vercel 或静态服务器。"
 
 先设置 `site` 与 `base`，在仓库 Settings → Pages 选择 GitHub Actions。上游 `check.yml` 只在 Node 22、24 上验证安装、类型检查和构建。下面是供个人博客另存为 `.github/workflows/deploy.yml` 的发布示例，默认发布分支为 `main`。
 
-```yaml
+```yaml [.github/workflows/deploy.yml]
 name: Deploy blog
 on:
   push:

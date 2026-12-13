@@ -7,7 +7,7 @@ description: "Configure the Algolia DocSearch interface."
 
 Use DocSearch when the site is already crawled by an Algolia DocSearch index.
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     search:

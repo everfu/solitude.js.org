@@ -9,7 +9,7 @@ description: "Publish to GitHub Pages, Netlify, Vercel, or a static server."
 
 Set `site` and `base`, then select GitHub Actions under Settings → Pages. Create `.github/workflows/deploy.yml`:
 
-```yaml
+```yaml [.github/workflows/deploy.yml]
 name: Deploy blog
 on:
   push:

@@ -11,7 +11,7 @@ Giscus 将每篇文章的讨论保存在 GitHub Discussions。先为公开仓库
 
 在博客根目录编辑 `hugo.yaml`，将以下字段合并到已有的 `params.solitude`。先用 `comment.use` 选定服务，再填写同一层级的服务配置。`repo` 填 `拥有者/仓库名`。从配置页分别复制仓库 ID 和分类 ID 到 `repo_id` 与 `category_id`。
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:

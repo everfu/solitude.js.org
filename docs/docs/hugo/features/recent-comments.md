@@ -20,7 +20,7 @@ Enable `recent_comments`, set its limit, cache duration, and page URL, then crea
 
 ## Example
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:
@@ -39,4 +39,4 @@ params:
 
 ## Related guides
 
-[Continue reading](/docs/hugo/configuration/navigation)
+[Navigation](/docs/hugo/configuration/navigation)

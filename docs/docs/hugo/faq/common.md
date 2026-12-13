@@ -32,4 +32,4 @@ No. Follow [Migrate from Hexo](/docs/hugo/migration/from-hexo).
 
 ## Related guides
 
-[Continue reading](/docs/hugo/deployment/build)
+[Build and URLs](/docs/hugo/deployment/build)

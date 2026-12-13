@@ -7,7 +7,7 @@ description: "配置可选渲染、PWA、注入、界面、广告和 CDN 功能�
 
 ## 内容与渲染
 
-```yaml
+```yaml [_config.solitude.yml]
 wordcount: true
 mermaid: true
 chart: false
@@ -22,7 +22,7 @@ katex:
 
 ## PWA 与注入
 
-```yaml
+```yaml [_config.solitude.yml]
 pwa:
   enable: true
   manifest: /manifest.json
@@ -46,7 +46,7 @@ extends:
 
 `console`、`keyboard`、`rightside`、`footer`、`translate`、`memorial` 和 `google_adsense` 都是可选顶层配置。请从 v4 默认配置复制完整区块，不要自行拼接不存在的嵌套字段。
 
-```yaml
+```yaml [_config.solitude.yml]
 CDN:
   internal: local # local / cdnjs / jsdelivr / unpkg / custom
   third_party: custom

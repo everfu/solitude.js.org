@@ -15,8 +15,7 @@ description: "设置站点信息，写第一篇文章并检查构建。"
 
 在根目录的 `site.config.ts` 中修改以下字段，保留原有菜单和主题配置。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

@@ -7,7 +7,7 @@ description: "控制主题色、显示模式、字体、加载、高亮和灯箱
 
 ## 颜色与显示模式
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     theme_color:

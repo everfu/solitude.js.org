@@ -11,7 +11,7 @@ description: "生成静态网站并配置发布地址。"
 
 如果博客发布到域名根目录，在博客的 `_config.yml` 设置生产域名和 `root: /`。如果地址带仓库名，例如 `https://example.github.io/blog/`，把子目录同时写入 `url` 和 `root`。[Hexo 地址配置](https://hexo.io/docs/configuration#URL)
 
-```yaml
+```yaml [_config.yml]
 url: https://example.github.io/blog
 root: /blog/
 ```

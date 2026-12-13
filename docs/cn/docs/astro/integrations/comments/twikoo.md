@@ -11,8 +11,7 @@ description: "配置评论服务并启用页面评论。"
 
 打开博客根目录的 `site.config.ts`，把下面的 `comment` 和服务配置合并到现有的 `theme` 对象里，保留已有菜单和站点设置。示例按 HTTPS 服务地址填写 `envId`。使用云开发环境时，按实际环境填写 ID 和相应地区。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

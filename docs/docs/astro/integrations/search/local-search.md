@@ -7,8 +7,7 @@ description: "Search generated content without an account."
 
 Local search reads `/search.xml` and is enabled and preloaded in the template. For on-demand loading:
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

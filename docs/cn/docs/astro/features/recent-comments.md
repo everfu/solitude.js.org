@@ -7,8 +7,7 @@ description: "配置聚合页面和侧栏。"
 
 内置地址为 `/recentcomments/`，页面类型是单数 `recentcomment`。页面、侧栏、文章参与者头像目前使用 Valine API。
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

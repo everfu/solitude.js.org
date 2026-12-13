@@ -7,7 +7,7 @@ description: "Configure post metadata, covers, copyright, sharing, related conte
 
 ## Defaults and metadata
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     post:

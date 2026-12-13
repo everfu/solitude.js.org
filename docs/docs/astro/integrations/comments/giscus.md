@@ -9,8 +9,7 @@ Enable Discussions on a public repository, install the Giscus App, and use the g
 
 ## Theme configuration
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

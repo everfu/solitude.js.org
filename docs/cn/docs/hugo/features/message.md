@@ -30,4 +30,4 @@ comment: true
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hugo/configuration/navigation)
+[导航](/cn/docs/hugo/configuration/navigation)

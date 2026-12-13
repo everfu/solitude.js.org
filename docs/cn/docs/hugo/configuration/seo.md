@@ -9,7 +9,7 @@ description: "配置规范站点 URL、元数据、Feed、Sitemap、robots 和�
 
 设置准确的生产 `baseURL`、站点标题、语言，以及每个页面的 `title` 和 `description`。Hugo 根据站点模型生成 canonical URL、RSS、Sitemap 与 robots 输出。
 
-```yaml
+```yaml [hugo.yaml]
 baseURL: https://example.com/
 title: 我的博客
 enableRobotsTXT: true

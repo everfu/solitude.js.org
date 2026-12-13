@@ -11,7 +11,7 @@ description: "将 Twikoo 接入 Solitude 文章和特色页面。"
 
 在博客根目录编辑 `hugo.yaml`，将以下字段合并到已有的 `params.solitude`。先用 `comment.use` 选定服务，再填写同一层级的服务配置。示例按 HTTPS 服务地址填写 `envId`。使用云开发环境时，按实际环境填写 ID 和相应地区。
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:

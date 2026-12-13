@@ -8,7 +8,7 @@ icon: "Navigation"
 
 ## Navigation bar
 
-```yaml
+```yaml [_config.solitude.yml]
 nav:
   group:
     Project:
@@ -32,7 +32,7 @@ The value before `||` is a URL and the value after it is an icon. Nested menu ob
 
 ## Context menu
 
-```yaml
+```yaml [_config.solitude.yml]
 right_menu:
   enable: true
   ctrlOriginalMenu: true

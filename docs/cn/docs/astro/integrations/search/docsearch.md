@@ -9,8 +9,7 @@ description: "连接外部搜索索引。"
 
 准备服务的应用 ID、索引名和公开搜索密钥：
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

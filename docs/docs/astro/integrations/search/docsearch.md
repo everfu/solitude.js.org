@@ -7,8 +7,7 @@ description: "Connect an external search index."
 
 Prepare the application ID, index name, and public search key:
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

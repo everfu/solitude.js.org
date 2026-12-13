@@ -11,7 +11,7 @@ description: "配置站点身份、语言、分页、Taxonomies 与必需输出�
 
 站点身份和 Hugo 行为保留在顶层。Solitude 直接读取 Hugo 标准值，不会在主题参数中重复定义。
 
-```yaml
+```yaml [hugo.yaml]
 baseURL: https://example.com/
 title: 我的博客
 defaultContentLanguage: zh-cn
@@ -27,7 +27,7 @@ taxonomies:
 
 ## Solitude 站点身份
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     site:
@@ -43,7 +43,7 @@ params:
 
 将以下两项合并到站点配置顶层。给 `content/posts/` 中的文章设置 `slug: hello-solitude` 后，输出地址为 `/p/hello-solitude.html`。
 
-```yaml
+```yaml [hugo.yaml]
 permalinks:
   posts: /p/:slug
 uglyURLs:

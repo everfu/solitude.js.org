@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { groupIconMdPlugin, groupIconVitePlugin, localIconLoader } from 'vitepress-plugin-group-icons'
 import { versions, intro } from './versions.mjs'
 import { sidebar } from './catalog.mjs'
 import { aliases, emitStaticFiles } from './static.mjs'
@@ -6,9 +7,10 @@ import { aliases, emitStaticFiles } from './static.mjs'
 const origin = new URL(process.env.SITE_URL || 'https://solitude.js.org').origin
 function navigation(cn) {
   const base = cn ? '/cn/docs/' : '/docs/'
+  const guide = cn ? '/cn/guide/' : '/en/guide/'
   return [
-    { text: cn ? '指南' : 'Guide', link: base + 'astro' + intro },
-    { text: cn ? '参考' : 'Reference', link: base + 'astro/reference/configuration' },
+    { text: cn ? '指南' : 'Guide', link: guide + 'what-is-solitude', activeMatch: '^' + guide + '(what-is-solitude|getting-started)' },
+    { text: cn ? '参考' : 'Reference', link: guide + 'reference', activeMatch: '/reference(/|$)' },
     { text: cn ? '主题版本' : 'Editions', items: versions.map(({ id, name }) => ({ text: name, link: base + id + intro })) }
   ]
 }
@@ -16,6 +18,7 @@ const edit = 'https://github.com/everfu/solitude.js.org/edit/main/docs/:path'
 export default defineConfig({
   title: 'Solitude', description: 'Solitude 博客主题的 Astro、Hugo 与 Hexo 使用指南。',
   cleanUrls: true,
+  markdown: { config: md => md.use(groupIconMdPlugin) },
   sitemap: { hostname: origin },
   head: [['link', { rel: 'icon', href: '/favicon.ico' }], ['meta', { property: 'og:image', content: origin + '/showcase/astro-home.webp' }]],
   locales: {
@@ -51,7 +54,11 @@ export default defineConfig({
       locales: { cn: { translations: { button: { buttonText: '搜索文档', buttonAriaLabel: '搜索文档' }, modal: { displayDetails: '显示详情', resetButtonTitle: '清除', backButtonTitle: '关闭', noResultsText: '未找到相关文档', footer: { selectText: '选择', navigateText: '切换', closeText: '关闭' } } } } }
     } }
   },
-  vite: { plugins: [{ name: 'legacy-doc-links', configureServer(server) {
+  vite: { plugins: [groupIconVitePlugin({
+    customIcon: Object.fromEntries(versions.map(({ id }) => [
+      id, localIconLoader(import.meta.url, '../public/frameworks/' + id + '.svg')
+    ]))
+  }), { name: 'legacy-doc-links', configureServer(server) {
     server.middlewares.use((req, res, next) => {
       const url = new URL(req.url, 'http://localhost')
       const target = aliases.get(url.pathname.replace(/\/$/, '') || '/')

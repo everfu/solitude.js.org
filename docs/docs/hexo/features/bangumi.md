@@ -40,4 +40,4 @@ See the [plugin repository](https://github.com/HCLonely/hexo-bilibili-bangumi) f
 
 ## Related guides
 
-[Continue reading](/docs/hexo/configuration/navigation)
+[Navigation](/docs/hexo/configuration/navigation)

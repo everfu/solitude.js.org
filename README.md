@@ -27,6 +27,6 @@ Netlify 执行 `pnpm build`，发布 `docs/.vitepress/dist`。更换域名时设
 
 ## 维护文档
 
-中文正文放在 `docs/cn/docs`，英文正文放在 `docs/docs`。在 `docs/.vitepress/groups.json` 中维护阅读顺序，在 `docs/public` 中存放图片。构建会生成双语搜索索引、历史地址跳转、原始 Markdown 和 `llms.txt`、`llms-full.txt`。历史链接清单见 [MIGRATION.md](MIGRATION.md)。
+公共指南位于 `docs/cn/guide` 和 `docs/en/guide`。三版中文正文放在 `docs/cn/docs`，英文正文放在 `docs/docs`。在 `docs/.vitepress/groups.json` 中维护阅读顺序，在 `docs/public` 中存放图片。构建会生成双语搜索索引、历史地址跳转、原始 Markdown 和 `llms.txt`、`llms-full.txt`。历史链接清单见 [MIGRATION.md](MIGRATION.md)。
 
 本站采用 [GPL-3.0](LICENSE)。

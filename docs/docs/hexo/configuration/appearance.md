@@ -5,7 +5,7 @@ icon: "Palette"
 ---
 
 # Appearance
-```yaml
+```yaml [_config.solitude.yml]
 theme_color:
   dark: "#ffc848"
   light: "#425AEF"

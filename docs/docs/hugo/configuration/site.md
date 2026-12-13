@@ -9,7 +9,7 @@ description: "Configure site identity, languages, pagination, taxonomies, and re
 
 Keep site identity and Hugo behavior at the top level. Solitude reads standard Hugo values instead of duplicating them under theme parameters.
 
-```yaml
+```yaml [hugo.yaml]
 baseURL: https://example.com/
 title: My Blog
 defaultContentLanguage: en
@@ -25,7 +25,7 @@ Keep the `Search` and `Links` output formats from the installation guide when th
 
 ## Solitude identity
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     site:

@@ -7,7 +7,7 @@ description: "Connect an Artalk server and site identifier."
 
 ## Configuration
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     comment:

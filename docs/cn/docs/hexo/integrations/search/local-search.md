@@ -13,7 +13,7 @@ npm install hexo-generator-search
 
 配置 Hexo `_config.yml`：
 
-```yaml
+```yaml [_config.yml]
 search:
   path: search.xml
   field: post
@@ -22,7 +22,7 @@ search:
 
 配置 `_config.solitude.yml`：
 
-```yaml
+```yaml [_config.solitude.yml]
 search:
   enable: true
   type: local

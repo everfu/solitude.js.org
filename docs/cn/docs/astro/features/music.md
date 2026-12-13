@@ -7,8 +7,7 @@ description: "分别配置音乐页面与跨页播放器。"
 
 音乐馆地址为 `/music/`，默认关闭。将配置合并到现有站点文件，保留其他菜单：
 
-```ts
-// site.config.ts
+```ts [site.config.ts]
 import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({

@@ -20,7 +20,7 @@ type: music
 
 ## 示例
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     music:
@@ -33,4 +33,4 @@ params:
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hugo/configuration/navigation)
+[导航](/cn/docs/hugo/configuration/navigation)

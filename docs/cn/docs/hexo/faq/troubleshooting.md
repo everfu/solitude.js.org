@@ -38,4 +38,4 @@ description: "排查 Solitude 4 构建、ES 模块、PJAX、数据文件、搜�
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hexo/deployment/build)
+[构建与地址](/cn/docs/hexo/deployment/build)

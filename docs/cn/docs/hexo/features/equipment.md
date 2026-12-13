@@ -20,8 +20,7 @@ aside: false
 ---
 ```
 
-```yaml
-# source/_data/equipment.yml
+```yaml [source/_data/equipment.yml]
 - class_name: 电脑
   description: 开发设备
   equipment_list:
@@ -36,4 +35,4 @@ aside: false
 
 ## 相关文档
 
-[继续阅读](/cn/docs/hexo/configuration/navigation)
+[导航菜单](/cn/docs/hexo/configuration/navigation)

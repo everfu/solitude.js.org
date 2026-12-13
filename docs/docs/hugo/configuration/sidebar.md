@@ -7,7 +7,7 @@ description: "Arrange sidebar modules for home, post, and feature pages."
 
 ## Module order
 
-```yaml
+```yaml [hugo.yaml]
 params:
   solitude:
     aside:

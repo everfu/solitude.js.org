@@ -13,7 +13,7 @@ Import the blog repository, use a Node.js version compatible with the theme and 
 
 Set the published URL in your site repository, select GitHub Actions under Settings → Pages, and create `.github/workflows/deploy.yml`:
 
-```yaml
+```yaml [.github/workflows/deploy.yml]
 name: Deploy
 on:
   push:
