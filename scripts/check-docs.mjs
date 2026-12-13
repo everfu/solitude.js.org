@@ -39,6 +39,9 @@ for (const { id } of versions) {
     assert(existsSync(join(dist, file)), 'Missing preview: ' + file)
   }
 }
+const redirects = readFileSync(join(dist, '_redirects'), 'utf8').trim().split(/\r?\n/)
+assert.deepEqual(redirects, Array.from(aliases, ([from, to]) => `${from} ${to} 301!`),
+  'Netlify redirects must match the static aliases and override the fallback HTML files')
 for (const [from, to] of aliases) {
   assert(html.has(to), 'Invalid redirect: ' + from)
   const page = readFileSync(join(dist, from === '/' ? 'index.html' : from + '.html'), 'utf8')

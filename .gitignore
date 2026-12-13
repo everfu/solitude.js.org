@@ -6,3 +6,5 @@ docs/.vitepress/.temp/
 .env*.local
 .vercel
 *.log
+
+.netlify/

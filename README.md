@@ -23,7 +23,13 @@ pnpm docs:check
 pnpm preview
 ```
 
-Netlify 执行 `pnpm build`，发布 `docs/.vitepress/dist`。更换域名时设置 `SITE_URL`，供站点地图和 Markdown 索引使用。
+## Netlify 部署
+
+使用仓库根目录的 [netlify.toml](netlify.toml)。Netlify 在 Node.js 22 下执行 `pnpm build && pnpm docs:check`，检查通过后发布 `docs/.vitepress/dist`。更换域名时设置 `SITE_URL`，供站点地图和 Markdown 索引使用。
+
+从 Next.js 迁移时，确保生产分支已包含 VitePress 项目，移除后台手动添加的 Next.js 插件和旧的 `.next` 发布目录。保留构建生成的 `_redirects` 和 `404.html`，避免添加将所有路径重写到首页的规则。
+
+安装 Netlify CLI 后，可运行 `netlify dev` 预览，或用 `netlify build --offline` 在本地检查生产构建。
 
 ## 维护文档
 

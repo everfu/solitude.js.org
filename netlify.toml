@@ -1,6 +1,10 @@
 [build]
-  command = "pnpm build"
+  command = "pnpm build && pnpm docs:check"
   publish = "docs/.vitepress/dist"
 
 [build.environment]
   NODE_VERSION = "22"
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+[dev]
+  framework = "vitepress"
