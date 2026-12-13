@@ -21,7 +21,7 @@ for (const lang of ['cn', 'en']) {
         articles.set(link, { text, markdown })
         return { text, link }
       }
-      return { text: group[lang], collapsed: !path.endsWith('/getting-started'), items: group.pages.map(page => section(posix.join(path, page))) }
+      return { text: group[lang], items: group.pages.map(page => section(posix.join(path, page))) }
     }
     const items = order.filter(key => groups[id + '/' + key]).map(key => section(id + '/' + key))
     items[0].text = name + ' · ' + items[0].text

@@ -5,12 +5,11 @@ import { aliases, emitStaticFiles } from './static.mjs'
 
 const origin = new URL(process.env.SITE_URL || 'https://solitude.js.org').origin
 function navigation(cn) {
-  const home = cn ? '/cn/' : '/en/'
+  const base = cn ? '/cn/docs/' : '/docs/'
   return [
-    { text: cn ? '文档指南' : 'Guides', items: versions.map(({ id, name }) => ({ text: name, link: (cn ? '/cn' : '') + '/docs/' + id + intro })) },
-    { text: cn ? '主题实景' : 'Showcase', link: home + '#showcase' },
-    { text: cn ? '赞助' : 'Sponsor', link: home + '#sponsors' },
-    { component: 'LanguageLink' }
+    { text: cn ? '指南' : 'Guide', link: base + 'astro' + intro },
+    { text: cn ? '参考' : 'Reference', link: base + 'astro/reference/configuration' },
+    { text: cn ? '主题版本' : 'Editions', items: versions.map(({ id, name }) => ({ text: name, link: base + id + intro })) }
   ]
 }
 const edit = 'https://github.com/everfu/solitude.js.org/edit/main/docs/:path'
@@ -20,15 +19,26 @@ export default defineConfig({
   sitemap: { hostname: origin },
   head: [['link', { rel: 'icon', href: '/favicon.ico' }], ['meta', { property: 'og:image', content: origin + '/showcase/astro-home.webp' }]],
   locales: {
-    root: { label: '', lang: 'en', description: 'Guides for the Astro, Hugo and Hexo editions of Solitude.', themeConfig: { nav: navigation(false), logoLink: '/en/' } },
-    cn: { label: '', lang: 'zh-CN', themeConfig: {
-      nav: navigation(true), logoLink: '/cn/', outline: { label: '本页目录', level: [2,3] },
+    root: { label: 'English', link: '/en/', lang: 'en', description: 'Guides for the Astro, Hugo and Hexo editions of Solitude.', themeConfig: { nav: navigation(false), footer: {
+      message: 'Released under the GPL-3.0 license.',
+      copyright: '<a id="sponsors" href="/en/resources#sponsors">Sponsor Solitude</a>'
+    }, logoLink: '/en/' } },
+    cn: { label: '简体中文', link: '/cn/', lang: 'zh-CN', themeConfig: {
+      nav: navigation(true), footer: {
+        message: '基于 GPL-3.0 许可发布',
+        copyright: '<a id="sponsors" href="/cn/resources#sponsors">赞助 Solitude</a>'
+      }, logoLink: '/cn/', outline: { label: '本页目录', level: [2,3] },
       sidebarMenuLabel: '文档目录', returnToTopLabel: '返回顶部', darkModeSwitchLabel: '外观',
       docFooter: { prev: '上一篇', next: '下一篇' }, editLink: { pattern: edit, text: '在 GitHub 上编辑此页' }
     } }
   },
   themeConfig: {
     logo: { light: '/logo.svg', dark: '/logo-dark.svg' }, sidebar, outline: [2,3],
+    i18nRouting: (_data, route, targetLocale) => {
+      const path = route.path.replace(/^\/(cn|en)(?=\/|$)/, '') || '/'
+      if (path.startsWith('/docs/')) return (targetLocale === 'cn' ? '/cn' : '') + path + route.query
+      return (targetLocale === 'cn' ? '/cn' : '/en') + path + route.query + route.hash
+    },
     editLink: { pattern: edit }, socialLinks: [{ icon: 'github', link: 'https://github.com/everfu/solitude.js.org' }],
     search: { provider: 'local', options: {
       _render(source, env, md) {

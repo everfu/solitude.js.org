@@ -17,7 +17,10 @@ for (const route of articles.keys()) {
   assert(articles.has(twin), 'Missing translation: ' + route)
   html.set(route, readFileSync(dist + route + '.html', 'utf8'))
 }
-for (const home of ['/cn/', '/en/']) html.set(home, readFileSync(dist + home + 'index.html', 'utf8'))
+for (const locale of ['/cn', '/en']) {
+  html.set(locale + '/', readFileSync(dist + locale + '/index.html', 'utf8'))
+  html.set(locale + '/resources', readFileSync(dist + locale + '/resources.html', 'utf8'))
+}
 for (const [from, to] of aliases) {
   assert(html.has(to), 'Invalid redirect: ' + from)
   const page = readFileSync(join(dist, from === '/' ? 'index.html' : from + '.html'), 'utf8')

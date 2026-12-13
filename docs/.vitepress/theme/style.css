@@ -1,57 +1,54 @@
+/* Homepage styles from vuejs/vitepress v2.0.0-alpha.21, docs/.vitepress/theme/styles.css.
+MIT License
+
+Copyright (c) 2019-present, Yuxi (Evan) You
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
 :root {
-  --vp-c-brand-1: #28694f;
-  --vp-c-brand-2: #387b5a;
-  --vp-c-brand-3: #285e47;
-  --vp-c-brand-soft: #52976a19;
-  --vp-font-family-base: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: -webkit-linear-gradient(
+    120deg,
+    #bd34fe 30%,
+    #41d1ff
+  );
+  --vp-home-hero-image-background-image: linear-gradient(
+    -45deg,
+    #bd34fe 50%,
+    #47caff 50%
+  );
+  --vp-home-hero-image-filter: blur(44px);
 }
-.dark { --vp-c-brand-1: #98d5a6; --vp-c-brand-2: #83c599; --vp-c-brand-3: #386c50 }
-.language-link { display:flex; align-items:center; gap:7px; font-size:14px; padding: 12px; font-weight:500 }
-.language-link:hover, .home a:hover { color:var(--vp-c-brand-1) }
-.home { max-width: 1192px; padding: 0 36px; margin:auto }
-.hero { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:48px; padding:52px 0 40px }
-.hero h1 { font-weight:760; font-size:clamp(58px,6vw,88px); line-height:.99; letter-spacing:-.065em }
-.hero-sub { display:inline-block; font-size:.60em; letter-spacing:-.05em; margin-top:12px }
-.hero-copy > p { color:var(--vp-c-text-2); max-width:31em; line-height:1.8; margin:20px 0 24px; font-size:16px }
-.accent { color:#6aa579 }
-.actions,.card-links { display:flex; align-items:center; gap:12px; flex-wrap:wrap }
-.actions a { border-radius:9px; padding:9px 18px; font-size:14px; font-weight:600 }
-.actions span { margin-left:8px }
-.home .primary { background:#295c45; color:white }
-.home .primary:hover { background:#214e3a; color:white }
-.secondary { background:var(--vp-c-bg-soft); border:1px solid var(--vp-c-divider) }
-.art { position:relative; background-color:#e6eddf; background-image:radial-gradient(#a4b4a4 0.7px, transparent 0.8px); background-size:12px 12px; border-radius:22px; overflow:hidden; aspect-ratio:1.52; display:grid; place-items:center; isolation:isolate }
-.orbit { width:80%; aspect-ratio:1; position:absolute; border:1px solid #fff9; border-radius:50%; box-shadow:0 0 0 38px #f9fff526,0 0 0 39px #fff6 }
-.shelf { position:relative; width:210px; height:240px; transform:translateY(-9px) }
-.book { position:absolute; width:100%; height:94%; border-radius:6px 14px 10px 6px; transform:rotate(-34deg) skew(18deg,7deg) scaleY(.70); box-shadow:-2px 3px 0 var(--cover),-4px 9px 0 #d7dac9,-5px 12px 0 var(--cover),-9px 20px 16px #1b342d30; background:var(--cover); color:#fff }
-.book > span { position:absolute; bottom:6px; left:16px; font:600 9px/1.2 monospace; letter-spacing:2px }
-.volume-3 { --cover:#3d5849; top:55px; left:-6px }
-.volume-2 { --cover:#87a58a; top:28px; left:-3px }
-.volume-1 { --cover:#c4dcac; color:#244735; top:0 }
-.cover { position:absolute; inset:9px 10px 25px; border:1px solid #749c78; border-radius:2px 8px 4px 2px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:11px }
-.cover img { width:69px; opacity:.76 }
-.cover small { font:700 11px monospace; letter-spacing:4px }
-.cover b { font-size:19px; letter-spacing:-.6px }
-.home-section { margin:26px 0 52px; scroll-margin-top:90px }
-.home h2 { margin-bottom:20px; font-size:25px; line-height:1.4; font-weight:690; letter-spacing:-.045em }
-.card-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px }
-.guide-card,.demo-card { border:1px solid var(--vp-c-divider); border-radius:14px; background:var(--vp-c-bg); overflow:hidden }
-.guide-card { padding:22px }
-.card-title { display:flex; align-items:center; gap:12px }
-.card-title img { width:43px; height:43px; padding:9px; border-radius:11px; background:#efeafa }
-.hugo .card-title img { background:#faeaf1 }.hexo .card-title img { background:#e4f0f7 }
-.card-title h3 { font-size:23px; font-weight:690; letter-spacing:-.035em }
-.card-title span { margin-left:auto; color:var(--vp-c-text-3) }
-.guide-card p { margin:15px 0 20px; font-size:14px; line-height:1.65; color:var(--vp-c-text-2) }
-.card-links { border-top:1px solid var(--vp-c-divider); padding-top:14px; font-size:13px; color:var(--vp-c-text-2) }
-.card-links a:first-child { color:var(--vp-c-brand-1); font-weight:650; margin-right:auto }
-.demo-card img { width:100%; aspect-ratio:1.85; object-fit:cover; object-position:top }
-.demo-card div,.home footer { display:flex; align-items:center; justify-content:space-between; gap:12px }
-.demo-card div { padding:14px 16px }.demo-card a,.home footer a { font-size:13px }
-.home footer { padding:26px 0 44px; border-top:1px solid var(--vp-c-divider); flex-wrap:wrap }
-.home footer div { display:flex; flex-wrap:wrap; gap:20px }
-@media(max-width:800px){.home{padding:0 24px}.hero{gap:24px}.shelf{scale:.8}.card-grid{gap:10px}.guide-card{padding:16px}}
-@media(max-width:680px){.home{padding:0 20px}.hero{grid-template-columns:1fr;gap:24px;padding:32px 0 8px}.hero h1{font-size:64px}.hero-copy>p{margin:16px 0 20px}.art{aspect-ratio:2;height:auto}.shelf{scale:.67;position:absolute}.card-grid{grid-template-columns:1fr;gap:12px}.home-section{margin-bottom:34px}.guide-card{padding:20px}.home h2{font-size:23px}.language-link{padding:14px 0}.home footer{align-items:start;flex-direction:column}}
-.edition-link { display:inline-flex; align-items:center; gap:7px; margin-bottom:12px; font-size:13px; font-weight:600; color:var(--vp-c-text-2) }
-.edition-link img { width:19px; height:19px }
-.dark .edition-link img { background:#f0f0ea; border-radius:4px; padding:2px }
+
+@media (min-width: 40rem) {
+  :root {
+    --vp-home-hero-image-filter: blur(56px);
+  }
+}
+
+@media (min-width: 60rem) {
+  :root {
+    --vp-home-hero-image-filter: blur(68px);
+  }
+}
+
+.VPHero .VPImage {
+  filter: drop-shadow(-2px 4px 6px rgba(0, 0, 0, 0.2));
+  padding: 1.125rem;
+}
