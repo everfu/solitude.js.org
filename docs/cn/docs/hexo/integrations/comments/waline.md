@@ -5,7 +5,13 @@ description: "将 Waline 配置为 Solitude 4 顶层评论服务。"
 
 # Waline 评论
 
-在 `_config.solitude.yml` 中配置公共行为并选择服务：
+先部署 Waline 服务，并记录部署后得到的 HTTPS 地址。服务端允许访问的域名应包含正式博客域名；如果要从预览域名试用，也要检查对应设置。
+
+## 配置
+
+编辑博客根目录的 `_config.solitude.yml`。将 `comment` 和服务配置分别放在文件顶层，保存后重新启动 Hexo。
+
+把 `envId` 改为 Waline 服务地址。
 
 ```yaml
 comment:
@@ -23,9 +29,13 @@ waline:
   option:
 ```
 
-服务配置是顶层区块，不是 `comment` 的子项。envId 使用公开 Waline 服务地址，服务专属客户端选项放在 option 下。
+Waline 客户端的其他选项放在 `option` 下。
 
-页面 Front Matter 可使用 `comment: false` 单独关闭评论。请验证首次加载、反复 PJAX 导航、发表评论、明暗模式、支持时的计数显示，以及生产域名白名单。
+## 在文章里验证
+
+打开一篇文章，滚动到评论区。在浏览器网络面板中核对请求的主机，然后点击另一篇文章并再次打开评论区。两页应分别读取各自的评论。
+
+如果只想关闭某一篇文章的评论，在它的 Front Matter 添加 `comment: false`。
 
 ## 相关文档
 

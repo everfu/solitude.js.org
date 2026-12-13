@@ -1,20 +1,18 @@
 ---
 title: "图片与媒体"
-description: "组件参数与可复制示例。"
+description: "给文章插入图片、图集与音视频。"
 ---
 
 # 图片与媒体
 
-在 `.mdx` 文章或页面中直接使用，主题自动注入组件。布尔值写成 `{true}` / `{false}`，对象使用 JSX 表达式。复杂 Markdown 与组件标签之间留空行。
-
-在线嵌入、仓库数据和图表库需要网络；本地媒体不依赖在线音乐开关。
+先用模板自带的封面试排一组相册。将示例放在 `src/content/posts/` 下的 `.mdx` 文章中；换成自己的图片时，例如把照片保存为 `public/img/walk.jpg`，在 `src` 中写 `/img/walk.jpg`。
 
 ## Image
 
 图片使用 `src` 和 `alt`，`caption` 添加图注，`style` 设置 CSS。
 
 ```mdx
-<Image src="/img/demo/cover-shortcodes-v2.webp" alt="Solitude component example" caption="Bundled sample image" />
+<Image src="/img/demo/cover-shortcodes-v2.webp" alt="Solitude 组件示例封面" caption="模板自带的封面图" />
 ```
 
 ## InlineImage
@@ -31,8 +29,8 @@ description: "组件参数与可复制示例。"
 
 ```mdx
 <Gallery columns={2}>
-<GalleryItem src="/img/demo/cover-getting-started-v2.webp" alt="Create" />
-<GalleryItem src="/img/demo/cover-pagination-v2.webp" alt="Collect" />
+<GalleryItem src="/img/demo/cover-getting-started-v2.webp" alt="入门文章封面" />
+<GalleryItem src="/img/demo/cover-pagination-v2.webp" alt="分页文章封面" />
 </Gallery>
 ```
 
@@ -92,8 +90,12 @@ description: "组件参数与可复制示例。"
 <YouTube id="aqz-KE-bpKQ" />
 ```
 
+## 在文章里查看效果
+
+先确认单张图片和图注可见，再检查图库中两张图的顺序。若图片显示为替代文字，直接在博客地址后打开该图片路径，核对文件名及大小写。
+
 ## 相关文档
 
-[组件索引](/cn/docs/astro/reference/components)
+[在线查看模板的组件示例](https://astro-solitude.efu.me/p/components/) · [组件索引](/cn/docs/astro/reference/components)
 
 依据模板提交 `949b74e`。[src/content.config.ts](https://github.com/everfu/astro-solitude/blob/949b74ebe24951df1b504dbc299fad1d61293e42/src/content.config.ts) · [src/content/posts/components.mdx](https://github.com/everfu/astro-solitude/blob/949b74ebe24951df1b504dbc299fad1d61293e42/src/content/posts/components.mdx)

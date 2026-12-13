@@ -5,9 +5,11 @@ description: "配置评论服务并启用页面评论。"
 
 # Valine
 
-使用客户端 App ID/key 与服务地址，并限制允许域名。最新评论、留言墙和参与者头像目前依赖 Valine API；访问量需启用 `visitor` 与相关展示开关。
+准备好 LeanCloud 应用的客户端 App ID、App Key 及服务地址，在应用后台配置博客的允许域名。主题把这些客户端参数写入页面，Master Key 只供服务端使用。
 
 ## 主题配置
+
+打开博客根目录的 `site.config.ts`，把下面的 `comment` 和服务配置合并到现有的 `theme` 对象里，保留已有菜单和站点设置。把 `appId`、`appKey` 换成同一个应用的客户端标识，`serverURLs` 按应用的实际服务域名填写。
 
 ```ts
 // site.config.ts
@@ -22,9 +24,15 @@ export default defineSolitudeConfig({
 });
 ```
 
+最新评论和留言墙可使用 Valine 的数据。若还要显示访问量，需另行启用 `visitor` 和页面上的访问量展示。
+
 文章 `comment` 默认为 true；设为 false 可关闭单篇评论。关于、音乐和归档等特殊布局会省略评论框。
 
-验证主题切换、页面直达和反复切页。完整部署说明见 [Valine 官方文档](https://valine.js.org/)。
+## 在文章里验证
+
+打开一篇文章并滚动到评论区。在你自己的测试站提交一条评论后刷新页面，检查它能否重新加载。如果写入请求被拒绝，优先核对应用的访问域名与客户端权限。
+
+完整部署说明见 [Valine 官方文档](https://valine.js.org/)。
 
 ## 相关文档
 

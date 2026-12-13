@@ -5,7 +5,7 @@ description: "设置地址、语言和作者。"
 
 # 站点配置
 
-将示例中的字段合并到现有 `site.config.ts`，保留自己的内容。
+假设你要发布一个叫「山间笔记」的中文博客。打开仓库根目录的 `site.config.ts`，在现有的 `defineSolitudeConfig` 中修改下列字段，保留原来的 `menus` 和 `theme`。把示例域名换成最终对外使用的地址。
 
 ```ts
 // site.config.ts
@@ -13,12 +13,12 @@ import { defineSolitudeConfig } from './src/config';
 
 export default defineSolitudeConfig({
   site: 'https://example.com',
-  title: 'My blog',
+  title: '山间笔记',
   description: 'Notes and stories.',
   locale: 'zh-CN',
   timeZone: 'Asia/Shanghai',
   hasCJKLanguage: true,
-  author: { name: 'Your name' },
+  author: { name: '小林' },
 });
 ```
 

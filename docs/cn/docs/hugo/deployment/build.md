@@ -5,6 +5,8 @@ description: "生成静态网站并配置发布地址。"
 
 # 构建与地址
 
+本地预览可以显示草稿，正式站点只包含本次生产构建发布的内容。下面先设置公开域名，再用生成的订阅与搜索文件核对结果。
+
 ## 构建自己的博客
 
 在博客根目录的 `hugo.yaml` 设置正式访问地址，例如 `baseURL: https://example.org/`。若站点托管在项目子路径，写完整前缀，例如 `https://example.org/blog/`，并逐项检查手写的图片和菜单地址。启用 `enableRobotsTXT: true` 可生成 robots.txt。

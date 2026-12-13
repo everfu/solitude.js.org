@@ -1,13 +1,11 @@
 ---
 title: "仓库卡片"
-description: "组件参数与可复制示例。"
+description: "把公开仓库的信息显示在文章里。"
 ---
 
 # 仓库卡片
 
-在 `.mdx` 文章或页面中直接使用，主题自动注入组件。布尔值写成 `{true}` / `{false}`，对象使用 JSX 表达式。复杂 Markdown 与组件标签之间留空行。
-
-在线嵌入、仓库数据和图表库需要网络；本地媒体不依赖在线音乐开关。
+在项目介绍的 `.mdx` 正文中插入仓库卡片，读者可以直接打开项目源码。根据仓库所在的平台选择下面的一种组件，`repo` 填写拥有者和仓库名。
 
 ## GitHub
 
@@ -41,8 +39,12 @@ description: "组件参数与可复制示例。"
 <Gitea host="https://codeberg.org" repo="forgejo/forgejo" />
 ```
 
+## 在文章里查看效果
+
+打开文章并点击卡片，核对是否进入指定项目。如果卡片缺少仓库信息，在浏览器网络面板查看对应平台的 API 请求，先核对仓库路径、公开访问权限和服务地址。
+
 ## 相关文档
 
-[组件索引](/cn/docs/astro/reference/components)
+[在线查看模板的组件示例](https://astro-solitude.efu.me/p/components/) · [组件索引](/cn/docs/astro/reference/components)
 
 依据模板提交 `949b74e`。[src/content.config.ts](https://github.com/everfu/astro-solitude/blob/949b74ebe24951df1b504dbc299fad1d61293e42/src/content.config.ts) · [src/content/posts/components.mdx](https://github.com/everfu/astro-solitude/blob/949b74ebe24951df1b504dbc299fad1d61293e42/src/content/posts/components.mdx)

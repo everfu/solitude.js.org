@@ -5,6 +5,8 @@ description: "安装 Solitude 4，并准备博客根目录中的主题配置。"
 
 # 安装 Solitude 4
 
+先准备一个能运行的 Hexo 博客，再在它的根目录安装主题。整个过程会用到两个文件：`_config.yml` 告诉 Hexo 加载哪个主题，`_config.solitude.yml` 存放你对主题默认值的修改。
+
 以下命令以 npm 和 Solitude **4.0.0** 为例。主题启动检查要求 Hexo 7 或更高，主题包要求 Node.js 18 或更高。使用 Hexo 8 时请准备 Node.js **20.19.0 或更高**。在已有博客中可用 `node -v` 和 `npm ls hexo` 核对。[主题包依赖](https://github.com/everfu/hexo-theme-solitude/blob/v4.0.0/package.json) · [Hexo 版本检查](https://github.com/everfu/hexo-theme-solitude/blob/v4.0.0/scripts/event/init.js) · [Hexo 环境要求](https://hexo.io/docs/)
 
 ## 准备博客目录

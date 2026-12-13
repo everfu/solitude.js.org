@@ -1,18 +1,18 @@
 ---
 title: "链接与集合"
-description: "组件参数与可复制示例。"
+description: "在文章里插入导航、友链与时间线。"
 ---
 
 # 链接与集合
 
-在 `.mdx` 文章或页面中直接使用，主题自动注入组件。布尔值写成 `{true}` / `{false}`，对象使用 JSX 表达式。复杂 Markdown 与组件标签之间留空行。
+在文章末尾给读者一个继续阅读的入口：只需要一个可点击的动作时用 `Button`，希望先解释目的地时用 `Link`。下面的组件写在 `src/content/posts/` 内的 `.mdx` 正文中。
 
 ## Button
 
 按钮链接使用 `url`、`text` 和可选的 Iconify 图标名 `icon`，`option` 添加样式类。
 
 ```mdx
-<Button url="/archives/" text="Read the posts" icon="lucide:book-open" />
+<Button url="/archives/" text="浏览归档" icon="lucide:book-open" />
 ```
 
 ## Link
@@ -20,7 +20,7 @@ description: "组件参数与可复制示例。"
 链接摘要使用 `url` 或 `link`、`title`、`desc` 或 `subtitle`。
 
 ```mdx
-<Link title="Astro" desc="Astro website" url="https://astro.build/" />
+<Link title="Astro" desc="Astro 官方文档与项目入口" url="https://astro.build/" />
 ```
 
 ## Card
@@ -53,8 +53,8 @@ description: "组件参数与可复制示例。"
 
 ```mdx
 <Timeline title="A theme journey" color="blue">
-<Timenode time="Step one" title="Create a site">Start from the template.</Timenode>
-<Timenode time="Step two" title="Start writing">Publish your first post.</Timenode>
+<Timenode time="第一步" title="创建博客">复制主题模板。</Timenode>
+<Timenode time="第二步" title="写第一篇文章">在本地预览文章。</Timenode>
 </Timeline>
 ```
 
@@ -66,8 +66,12 @@ description: "组件参数与可复制示例。"
 <Timeline><Timenode time="Now" title="Keep creating">Keep the moments worth sharing.</Timenode></Timeline>
 ```
 
+## 在文章里查看效果
+
+点击示例中的「浏览归档」，应进入本站归档页；链接摘要应显示标题与说明。时间线按 `Timenode` 的书写顺序显示，两条记录各有自己的标题。
+
 ## 相关文档
 
-[组件索引](/cn/docs/astro/reference/components)
+[在线查看模板的组件示例](https://astro-solitude.efu.me/p/components/) · [组件索引](/cn/docs/astro/reference/components)
 
 依据模板提交 `949b74e`。[src/content.config.ts](https://github.com/everfu/astro-solitude/blob/949b74ebe24951df1b504dbc299fad1d61293e42/src/content.config.ts) · [src/content/posts/components.mdx](https://github.com/everfu/astro-solitude/blob/949b74ebe24951df1b504dbc299fad1d61293e42/src/content/posts/components.mdx)

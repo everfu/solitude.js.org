@@ -5,7 +5,7 @@ description: 在普通 Hexo 页面使用主题内置 gallery 标签。
 
 # 相册
 
-在博客根目录执行 `npx hexo new page gallery`，将两张自己的照片放到 `source/img/gallery/`。在生成的 `source/gallery/index.md` 中填入以下内容。Solitude 4 自带的 `gallery` 块标签会把 Markdown 图片渲染为一组相册项。[主题相册标签](https://github.com/everfu/hexo-theme-solitude/blob/v4.0.0/scripts/tags/gallery.js)
+在博客根目录执行 `npx hexo new page gallery`，将两张自己的照片分别保存为 `source/img/gallery/01.jpg` 和 `source/img/gallery/02.jpg`。在生成的 `source/gallery/index.md` 中填入以下内容。Solitude 4 自带的 `gallery` 块标签会把 Markdown 图片渲染为一组相册项。[主题相册标签](https://github.com/everfu/hexo-theme-solitude/blob/v4.0.0/scripts/tags/gallery.js)
 
 ```markdown
 ---

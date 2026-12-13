@@ -5,9 +5,11 @@ description: "配置评论服务并启用页面评论。"
 
 # Twikoo
 
-先部署 Twikoo，填写公开环境地址；按部署地区设置 `region`。
+先取得已部署的 Twikoo 环境 ID 或公开服务地址。下面把它接到一篇文章的末尾，保留懒加载，让读者滚动到评论区时再加载服务。
 
 ## 主题配置
+
+打开博客根目录的 `site.config.ts`，把下面的 `comment` 和服务配置合并到现有的 `theme` 对象里，保留已有菜单和站点设置。示例按 HTTPS 服务地址填写 `envId`。使用云开发环境时，按实际环境填写 ID 和相应地区。
 
 ```ts
 // site.config.ts
@@ -23,7 +25,11 @@ export default defineSolitudeConfig({
 
 文章 `comment` 默认为 true；设为 false 可关闭单篇评论。关于、音乐和归档等特殊布局会省略评论框。
 
-验证主题切换、页面直达和反复切页。完整部署说明见 [Twikoo 官方文档](https://twikoo.js.org/)。
+## 在文章里验证
+
+打开文章并滚动到底部，确认出现昵称和评论输入框。若框体出现但读取评论失败，在浏览器网络面板检查请求发往的环境地址，并核对服务端允许的博客域名。
+
+完整部署说明见 [Twikoo 官方文档](https://twikoo.js.org/)。
 
 ## 相关文档
 

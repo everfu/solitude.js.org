@@ -5,7 +5,13 @@ description: "将 Valine 配置为 Solitude 4 顶层评论服务。"
 
 # Valine 评论
 
-在 `_config.solitude.yml` 中配置公共行为并选择服务：
+准备好 LeanCloud 应用的客户端 App ID、App Key 及服务地址，在应用后台配置博客的允许域名。主题把这些客户端参数写入页面，Master Key 只供服务端使用。
+
+## 配置
+
+编辑博客根目录的 `_config.solitude.yml`。将 `comment` 和服务配置分别放在文件顶层，保存后重新启动 Hexo。
+
+把 `appId`、`appKey` 换成同一个应用的客户端标识，`serverURLs` 按应用的实际服务域名填写。
 
 ```yaml
 comment:
@@ -27,9 +33,11 @@ valine:
   option:
 ```
 
-服务配置是顶层区块，不是 `comment` 的子项。在 LeanCloud 中限制生产域名，任何情况下都不要暴露 Master Key。
+## 在文章里验证
 
-页面 Front Matter 可使用 `comment: false` 单独关闭评论。请验证首次加载、反复 PJAX 导航、发表评论、明暗模式、支持时的计数显示，以及生产域名白名单。
+打开一篇文章并滚动到评论区。在你自己的测试站提交一条评论后刷新页面，检查它能否重新加载。如果写入请求被拒绝，优先核对应用的访问域名与客户端权限。
+
+如果只想关闭某一篇文章的评论，在它的 Front Matter 添加 `comment: false`。
 
 ## 相关文档
 

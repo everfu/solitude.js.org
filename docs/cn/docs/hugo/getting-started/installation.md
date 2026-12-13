@@ -5,6 +5,8 @@ description: "将 Solitude 安装为 Hugo 主题，并启用主题需要的输�
 
 # 安装
 
+Solitude 由 Hugo 在构建时生成静态页面。下面从一个博客仓库开始，把主题放到 `themes/solitude/`，再让 Hugo 生成首页和本地搜索用的索引。如果只是想先浏览带内容的示例，可以直接[运行示例站](./first-run#单独运行官方示例)。
+
 ## 准备站点
 
 安装 Git 和 Hugo **0.164.0+**，运行 `git --version` 和 `hugo version` 确认终端能找到它们。主题的样式和脚本随 Hugo 构建，无需安装 npm 依赖。[Hugo 安装说明](https://gohugo.io/installation/)
@@ -37,6 +39,10 @@ outputs:
   home: [HTML, RSS, Search, Links]
 ```
 
-`Search` 和 `Links` 分别生成搜索索引和友链数据，主题已定义这两种格式。保存后按[首次运行](./first-run)创建文章。
+## 检查主题是否已加载
+
+在 `my-blog/` 运行 `hugo server`，打开终端给出的地址。即使还没有文章，首页也会加载 Solitude 的导航和样式。在同一地址后加上 `/search.xml`，应该能打开 XML；其中的文章条目要等写完第一篇文章才会出现。
+
+如果 Hugo 提示找不到主题，先看 `themes/solitude/theme.toml` 是否存在。如果首页正常而索引返回 404，检查 `outputs.home` 是否包含 `Search`。同一行中的 `Links` 负责生成友链数据。按 Ctrl+C 停止预览，然后[创建第一篇文章](./first-run)。
 
 上游依据 · [README.md](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/README.md) · [theme.toml](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/theme.toml) · [hugo.yaml](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/hugo.yaml)

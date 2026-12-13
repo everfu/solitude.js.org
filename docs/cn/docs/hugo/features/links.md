@@ -37,6 +37,10 @@ build:
 ]
 ```
 
+## 检查第一条友链
+
+运行 `hugo server -D`，在 `/links/` 中找到「常读博客」和「Solitude 文档」。再打开 `/links.json` 搜索同一个站点名称。页面有卡片而 JSON 返回 404 时，核对 `outputs.home` 中的 `Links`。
+
 [把页面加入菜单](../configuration/navigation)
 
 上游依据 · [exampleSite/content/links/links.jsonc](https://github.com/everfu/hugo-solitude/blob/19ea1541811a353129d1466e233c4897be4b68d1/exampleSite/content/links/links.jsonc)

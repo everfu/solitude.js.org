@@ -5,6 +5,8 @@ description: "设置站点信息，写第一篇文章并检查构建。"
 
 # 首次运行
 
+这一篇把模板里的示例博客改成自己的站点，并发布一篇可以通过 `/p/hello-world/` 打开的文章。以下操作都在[刚刚复制的模板仓库](./installation)里完成。
+
 ## 打开示例博客
 
 在含有 `package.json` 的博客根目录运行 `pnpm dev`，打开终端显示的本地地址。先访问 `/p/getting-started/`，再打开 `/p/components/`，确认文章和 MDX 示例都能显示。开发时保持终端运行，按 Ctrl+C 可以停止服务。
@@ -28,7 +30,7 @@ export default defineSolitudeConfig({
 });
 ```
 
-部署在子目录时增加 `base`，例如 `/blog/`。
+保存后回到首页，查看浏览器标签上的站点名。把 `site` 换成准备发布的正式域名；本地开发仍然使用终端给出的地址。若最终地址是 `https://example.com/blog/`，则把 `site` 设为 `https://example.com`，并在同一级增加 `base: '/blog/'`。
 
 ## 写第一篇文章
 
